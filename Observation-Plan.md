@@ -5,8 +5,11 @@ The primary aim of this observation is to gather insights into user behavior dur
 Duration of Cooking: Measure the time taken by users to complete their meal preparation. <br>
 
 User Enjoyment: Assess whether users appear to enjoy the cooking process. <br>
+
 Satisfaction with Final Dish: Determine if users are satisfied with their final dish or if they encounter any mishaps. <br>
+
 Comfort with Kitchen Utensils: Observe the users' comfort levels in handling kitchen utensils and equipment. <br>
+
 Use of External Aids: Note how often users refer to recipes, watch videos, listen to music, or check their phones during cooking. <br>
 
 ## Methodology
