@@ -15,7 +15,7 @@ Satisfaction with Final Dish: Determine if users are satisfied with their final 
 Comfort with Kitchen Utensils: Observe the users' comfort levels in handling kitchen utensils and equipment.
 Use of External Aids: Note how often users refer to recipes, watch videos, listen to music, or check their phones during cooking.
 
-3. Methodology
+#3. Methodology
 Pre-Prototype Observation:
 
 Setting: The observation will take place in a natural kitchen setting, where team members will observe their roommates during lunch and dinner without any intervention.
