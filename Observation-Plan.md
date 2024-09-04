@@ -14,6 +14,7 @@ User Enjoyment: Assess whether users appear to enjoy the cooking process.
 Satisfaction with Final Dish: Determine if users are satisfied with their final dish or if they encounter any mishaps.
 Comfort with Kitchen Utensils: Observe the users' comfort levels in handling kitchen utensils and equipment.
 Use of External Aids: Note how often users refer to recipes, watch videos, listen to music, or check their phones during cooking.
+
 3. Methodology
 Pre-Prototype Observation:
 
