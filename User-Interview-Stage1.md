@@ -34,13 +34,13 @@ description based on literature review
 11. Do you think that cooking can be transformed from a task to an enjoyable social activity? Please specify how this would work.
 
 
-New questions: Relating to design choices FROM WEDNESDAY CONTACT
+**New questions: Relating to design choices FROM WEDNESDAY CONTACT**
 
 If you were to partake in a shared cooking experience with your friends or family would you prefer two people (you and them) or would you not mind a group experience?
 
 Would you prefer to organise a recipe with your friend or let the app determine this for you in a shared cooking experience?
 
-### Gathered Data
+## Gathered Data
 
 
 ## Analysis Gathered Data
