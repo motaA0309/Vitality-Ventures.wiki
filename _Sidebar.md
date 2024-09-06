@@ -1,3 +1,5 @@
 # Table of Contents
 [Home](./)
-## User Interview
+## User Research
+ * [Interview](Interview)
+ * [Observation](Observation) 
