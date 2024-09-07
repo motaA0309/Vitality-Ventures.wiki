@@ -28,6 +28,7 @@ Step-by-Step Guidance: The app presents each step of the recipe in sequence via 
 ## Target Audience
 ## Plan of work
 ## Design & Implementation Methods
+## Ethical Considerations
 
 ## Team Intro
 * Chong Xue is our expert in understanding what users need and coming up with creative ideas. He has strong experience in HCI design and is great at leading our team discussions and presentations.
