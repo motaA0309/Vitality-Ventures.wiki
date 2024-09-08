@@ -1,19 +1,10 @@
 # User Interview Stage 1
-
-## Background
-describe current design stage 
-
 ## Introduction
-This user test intends to determine ********
-These interviews focus mostly on  ************ <br>
 
-## Test Plan
+### Interview Instruction
 Our target users are University students with unhealthy eating behaviours. We will collect data by conducting interviews with university students. We will design interview questions specifically related to cooking habits, preferences, and experiences. We will also discuss the interview questions in team meetings and iteratively improve them a few times. Then we will find random university students at UQ and interview them. We aim to interview 10 students in total. During the interviews, we will take notes on the responses. Finally, we will analyse the data collected and find insights.
 
-
-### 
-
-## Interview Goals
+### Interview Goals
 * Refine and narrow down the target user group
 * Dig out real user needs & values
 * Confirm or improve the current design concept
