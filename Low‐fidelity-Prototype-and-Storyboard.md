@@ -6,6 +6,8 @@
 
 ## Interface design
 ## Paper Prototype
+![3500 simple paper prototype](https://github.com/user-attachments/assets/7f81059d-9f4b-49eb-a143-6eb30808e54a)
+
 ## Storyboard (stage 1)
 ![3500 storyboard](https://github.com/user-attachments/assets/66da988c-4fb4-4a7e-bd95-d6388bfd2147)
 
