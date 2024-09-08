@@ -33,11 +33,12 @@ https://docs.google.com/document/d/11POYKYdn7MXgX1T0Pc6rEgsG85XYvLVZSrEnZQ40EQk/
 
 ## Analysis and Summary of Data
 
-Observation 1 (KK)
+### Observation 1 (KK)
 
-The participant listens to music or watches tutorial videos while cooking and takes breaks while ingredients are simmering. During these breaks, they also search for other recipes. Although they hesitated many times, their mood didn’t change much, as they generally enjoy the cooking process. When encountering difficulties, they like to share their experiences with friends or acquaintances.
+In this observation, the participant cooked curry for the first time, facing challenges due to inconsistent online recipes. They frequently checked instructions and hesitated about steps like when to add water, milk, or soy sauce. Despite these difficulties, they maintained a steady mood, viewing the process as experimental. They added dark chocolate based on anime references, which affected the dish’s color, but adjustments with milk improved it. In a follow-up interview, the participant shared that cooking with others could provide advice, though they typically rely on their own preferences. They also enjoy sharing cooking experiences, whether successful or not.
 
-Analyse each question's feedback, and reflect to the design concept. How to improve, what to do next?
-Does the gathered data prove the inital design concept? how?
+### Observation 2 (Xana)
+
+During the observation, the user experienced frustration while cooking a new recipe. They frequently complained that the video tutorial lacked sufficient details, leading to mistakes and inefficiency. The user had to repeatedly check the recipe on their phone, which disrupted the cooking process. Additionally, they found cooking to be boring and unsatisfying, and the final dish did not meet expectations. The user attributed the poor result to missing important steps due to the recipe’s lack of clarity. Overall, the experience was negative, with dissatisfaction in both the process and outcome.
 
 ## Future Testing/Evaluation Plan
