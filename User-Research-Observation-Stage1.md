@@ -29,7 +29,14 @@ Post-Prototype Observation:
 
 ## Observation Data 
 
-## Analysis and Summarize Data
+https://docs.google.com/document/d/11POYKYdn7MXgX1T0Pc6rEgsG85XYvLVZSrEnZQ40EQk/edit?usp=sharing
+
+## Analysis and Summary of Data
+
+Observation 1 (KK)
+
+The participant listens to music or watches tutorial videos while cooking and takes breaks while ingredients are simmering. During these breaks, they also search for other recipes. Although they hesitated many times, their mood didn’t change much, as they generally enjoy the cooking process. When encountering difficulties, they like to share their experiences with friends or acquaintances.
+
 Analyse each question's feedback, and reflect to the design concept. How to improve, what to do next?
 Does the gathered data prove the inital design concept? how?
 
