@@ -1,8 +1,19 @@
 # User Interview Stage 1
 
-## Progress and description of the current project
-### Target User
+## Background
+
+## Introduction
+
+This user test intends to determine 
+These tests focus mostly on   
+(Note: data from user testing may also be provided synchronously to developers for development and optimization.)
+
+## Test Plan
+**who will be the participants?**
 University students with unhealthy eating behaviours
+how to gather the data?
+
+
 ### 
 
 ## Interview Goals
@@ -43,6 +54,7 @@ Would you prefer to organise a recipe with your friend or let the app determine 
 ## Gathered Data
 
 
-## Analysis Gathered Data
+## Analysis and Summary
+Analyse each question's feedback, and reflect to the design concept. How to improve, what to do next?
 
-## Future Testing/Evaluation
+## Future Interview/Evaluation Plan
