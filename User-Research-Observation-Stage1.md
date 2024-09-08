@@ -9,8 +9,7 @@ The primary aim of this observation is to gather insights into user behavior dur
 **Observation Approach**: Team members will discreetly note observations from a distance, ensuring they do not interrupt or influence the cooking process. <br>
 
 **Potential Observations**: Team members may observe a range of behaviors, from users cutting themselves or burning food to displaying proficient cooking skills and creating a beautiful meal. <br>
-
-
+<br>
 #### Post-Prototype Observation:
 
 **Scenario**: After developing the prototype, users will be invited to cook simultaneously with a friend, following a recipe chosen by the team. <br>
