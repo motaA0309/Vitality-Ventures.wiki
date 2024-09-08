@@ -4,14 +4,14 @@ The primary aim of this observation is to gather insights into user behavior dur
 ### Observation Instruction
 Pre-Prototype Observation:
 
-Setting: The observation will take place in a natural kitchen setting, where team members will observe their roommates during lunch and dinner without any intervention. </br>
-Observation Approach: Team members will discreetly note observations from a distance, ensuring they do not interrupt or influence the cooking process. </br>
-Potential Observations: Team members may observe a range of behaviors, from users cutting themselves or burning food to displaying proficient cooking skills and creating a beautiful meal. </br>
+Setting: The observation will take place in a natural kitchen setting, where team members will observe their roommates during lunch and dinner without any intervention. <br>
+Observation Approach: Team members will discreetly note observations from a distance, ensuring they do not interrupt or influence the cooking process. <br>
+Potential Observations: Team members may observe a range of behaviors, from users cutting themselves or burning food to displaying proficient cooking skills and creating a beautiful meal. <br>
 
 Post-Prototype Observation:
 
-Scenario: After developing the prototype, users will be invited to cook simultaneously with a friend, following a recipe chosen by the team.
-Observation Focus: The team will observe how the presence of a friend influences the cooking experience, noting whether the collaboration leads to improved mood, reduced anxiety, or potential conflicts that may affect the cooking outcome.
+Scenario: After developing the prototype, users will be invited to cook simultaneously with a friend, following a recipe chosen by the team. <br>
+Observation Focus: The team will observe how the presence of a friend influences the cooking experience, noting whether the collaboration leads to improved mood, reduced anxiety, or potential conflicts that may affect the cooking outcome. <br>
 ### Observation Goals
 Duration of Cooking: Measure the time taken by users to complete their meal preparation.
 User Enjoyment: Assess whether users appear to enjoy the cooking process.
