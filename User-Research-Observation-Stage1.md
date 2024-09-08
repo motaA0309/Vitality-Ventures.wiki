@@ -2,7 +2,7 @@
 ## Observation Introduction
 The primary aim of this observation is to gather insights into user behavior during the cooking process, focusing on participants' mood, cooking skills, and overall experience in the kitchen. This data will establish a baseline for understanding user emotions and actions during cooking, which will later be compared to sessions where users cook with family and friends.
 ### Observation Instruction
-Pre-Prototype Observation:
+### Pre-Prototype Observation:
 
 **Setting**: The observation will take place in a natural kitchen setting, where team members will observe their roommates during lunch and dinner without any intervention. <br>
 
@@ -10,7 +10,7 @@ Pre-Prototype Observation:
 
 **Potential Observations**: Team members may observe a range of behaviors, from users cutting themselves or burning food to displaying proficient cooking skills and creating a beautiful meal. <br>
 
-Post-Prototype Observation:
+### Post-Prototype Observation:
 
 **Scenario**: After developing the prototype, users will be invited to cook simultaneously with a friend, following a recipe chosen by the team. <br>
 
