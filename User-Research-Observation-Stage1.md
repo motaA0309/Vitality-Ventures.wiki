@@ -13,6 +13,11 @@ Post-Prototype Observation:
 Scenario: After developing the prototype, users will be invited to cook simultaneously with a friend, following a recipe chosen by the team.
 Observation Focus: The team will observe how the presence of a friend influences the cooking experience, noting whether the collaboration leads to improved mood, reduced anxiety, or potential conflicts that may affect the cooking outcome.
 ### Observation Goals
+Duration of Cooking: Measure the time taken by users to complete their meal preparation.
+User Enjoyment: Assess whether users appear to enjoy the cooking process.
+Satisfaction with Final Dish: Determine if users are satisfied with their final dish or if they encounter any mishaps.
+Comfort with Kitchen Utensils: Observe the users' comfort levels in handling kitchen utensils and equipment.
+Use of External Aids: Note how often users refer to recipes, watch videos, listen to music, or check their phones during cooking.
 ## Observation Data 
 
 ## Analysis and Summarize Data
