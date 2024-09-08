@@ -2,7 +2,7 @@
 
 ## Progress and description of the current project
 ### Target User
-description based on literature review
+University students with unhealthy eating behaviours
 ### 
 
 ## Interview Goals
