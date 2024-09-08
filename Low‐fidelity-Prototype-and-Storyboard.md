@@ -7,4 +7,6 @@
 ## Interface design
 ## Paper Prototype
 ## Storyboard (stage 1)
+![3500 storyboard](https://github.com/user-attachments/assets/66da988c-4fb4-4a7e-bd95-d6388bfd2147)
+
 ## Plan for Testing/Evaluation 
