@@ -1,11 +1,11 @@
 # User Interview Stage 1
 
 ## Background
+describe current design stage 
 
 ## Introduction
-
-This user test intends to determine 
-These tests focus mostly on   
+This user test intends to determine ********
+These interviews focus mostly on  ************ 
 (Note: data from user testing may also be provided synchronously to developers for development and optimization.)
 
 ## Test Plan
