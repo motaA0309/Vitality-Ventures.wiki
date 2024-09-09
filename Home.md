@@ -38,11 +38,13 @@ The target audience group is student who just leave home to university. Since th
 
 | **WEEK** | **User research** | **Desgin&Implementation Process** |
 | --------------- | --------------- | --------------- |
-| WEEK7|* **User Interview** * Each team member need to do at least 2 User Interviews and syns the gathered raw data to the drive and Wiki Page * User Observation * Team member who live with roommate can do the observation, at least 2 Observations | **Low-fidelity Paper Prototype** <br> **Corresponding Storyboard** |
+| WEEK7|**User Interview** <br> Each team member need to do at least 2 User Interviews and syns the gathered raw data to the drive and Wiki Page <br> User Observation <br> Team member who live with roommate can do the observation, at least 2 Observations | **Low-fidelity Paper Prototype** <br> **Corresponding Storyboard** |
 | WEEK8|**User Testing** <br> _**Think-Aloud & HCI evaluation**_ | Improve the initial design <br> Complete the digital prototype interface|
-| WEEK9|**User Resaerch (browse and research the existing projects)** <br> | Implement the features and functions to make the prototype become interactive and functional |
-| WEEK10| User testing (check the functionality and usability of the interactive prototype) |
-
+| WEEK9|**User Resaerch (browse and research the existing projects)** <br> | Implement the main features and functions to make the prototype become interactive and functional |
+| WEEK10| User testing (check the functionality and usability of the interactive prototype) | refine the interface design|
+| WEEK11| HCI | Implement several additional features |
+| WEEK12| Preparation to tradeshow | refine the design and interactive process (based on the previous user testing feedback |
+| WEEK13| Preparation to tradeshow | Build the project website <br> create the poster  |
 
 
 
