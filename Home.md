@@ -26,7 +26,24 @@ Step-by-Step Guidance: The app presents each step of the recipe in sequence via 
 
 ## Domain & Context
 ## Target Audience
+The target audience group is student who just leave home to university. Since they are more likely to need to learn how to cook for themselves and take care of themselves. Many of this group will miss the food that their family and relatives used to make and be able to eat previous familiar food. <br>
+
+### Literature sources
+**Food, Mood, Context: Examining College Students’ Eating Context and Mental Well-being**
+**DOI Link: https://dl.acm.org/doi/10.1145/3533390 **
+
+**Abstract: **The experience of a college education not only opens a gateway to new possibilities but also challenges students in a variety of ways, such as adjusting to a new environment, living apart from family—many for the first time—and adapting to more extensive academic workload. Such challenges often lead to college students adopting unhealthy eating behaviours, such as irregular eating patterns and junk food consumption. Unhealthy eating behaviour is often associated with a variety of mental well-being concerns such as depression, anxiety, stress, and mood
+
 ## Plan of work
+
+| **WEEK** | **User research** | **Desgin&Implementation Process** |
+| --------------- | --------------- | --------------- |
+| WEEK7|User Interview<br> User Observation| Low-fidelity Paper Prototype<br>Corresponding Storyboard |
+| WEEK7|User Interview<br> User Observation| Low-fidelity Paper Prototype<br>Corresponding Storyboard |
+
+
+
+
 ## Design & Implementation Methods
 ## Ethical Considerations
 
