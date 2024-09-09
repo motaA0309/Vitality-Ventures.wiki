@@ -22,7 +22,7 @@ Step-by-Step Guidance: The app presents each step of the recipe in sequence via 
 ## Potential future features
 * **Role-Playing as Ingredients:** Each user can choose an ingredient to represent, which ties into the chosen recipe. For instance, if the recipe calls for tomatoes or cabbage, the app assigns each participant as that ingredient. This adds a playful, creative element to the cooking process.
 * **Recipe Match for New Social Connections:** The app features a recipe-matching session that pairs users with others based on similar cooking preferences or goals, helping them make new social connections while cooking.
-* **Automatic Video Generation: ** The app creates short, humorous videos from the shared photos, allowing users to relive the experience. These videos keep users engaged and provide a fun way to stay in a positive mindset.
+* **Automatic Video Generation:** The app creates short, humorous videos from the shared photos, allowing users to relive the experience. These videos keep users engaged and provide a fun way to stay in a positive mindset.
 
 ## Domain & Context
 ## Target Audience
@@ -32,7 +32,7 @@ The target audience group is student who just leave home to university. Since th
 **Food, Mood, Context: Examining College Students’ Eating Context and Mental Well-being**
 **DOI Link: https://dl.acm.org/doi/10.1145/3533390 **
 
-**Abstract: **The experience of a college education not only opens a gateway to new possibilities but also challenges students in a variety of ways, such as adjusting to a new environment, living apart from family—many for the first time—and adapting to more extensive academic workload. Such challenges often lead to college students adopting unhealthy eating behaviours, such as irregular eating patterns and junk food consumption. Unhealthy eating behaviour is often associated with a variety of mental well-being concerns such as depression, anxiety, stress, and mood
+**Abstract: ** The experience of a college education not only opens a gateway to new possibilities but also challenges students in a variety of ways, such as adjusting to a new environment, living apart from family—many for the first time—and adapting to more extensive academic workload. Such challenges often lead to college students adopting unhealthy eating behaviours, such as irregular eating patterns and junk food consumption. Unhealthy eating behaviour is often associated with a variety of mental well-being concerns such as depression, anxiety, stress, and mood
 
 ## Plan of work
 
