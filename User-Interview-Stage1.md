@@ -33,7 +33,7 @@ Our target users are University students with unhealthy eating behaviours. We wi
 11. Do you think that cooking can be transformed from a task to an enjoyable social activity? Please specify how this would work.
 
 
-**New questions: Relating to design choices FROM WEDNESDAY CONTACT**
+**New questions: Relating to design choices FROM WEDNESDAY (WEEK 7) CONTACT**
 
 If you were to partake in a shared cooking experience with your friends or family would you prefer two people (you and them) or would you not mind a group experience?
 
