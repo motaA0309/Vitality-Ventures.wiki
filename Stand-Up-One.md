@@ -24,4 +24,12 @@ Incorporating physical sensors into the kitchen could provide real-time data on 
 
 ## Existing Solutions
 
+#Giga AR#
+
+Vodafone Germany, in collaboration with Nreal and TV chef Steffen Henssler, launched Giga AR, an augmented reality cooking experience using Nreal's mixed reality glasses. The glasses offer hands-free, real-time cooking instructions, guided by professional chefs and platforms like Kitchen Stories (a recipe book app).
+
+https://www.vodafone.com/news/technology/bringing-virtual-reality-kitchen
+
+
+
 Will add videos
