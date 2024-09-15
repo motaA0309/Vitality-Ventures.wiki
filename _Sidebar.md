@@ -1,6 +1,6 @@
 # Table of Contents
 [Home](./)
-## Stand-up One (week8)
+## Stand-up One (Week 8)
  * [Stand-up One](https://github.com/motaA0309/Vitality-Ventures/wiki/Stand-Up-One)
 ### User Research
  * [Interview](https://github.com/motaA0309/Vitality-Ventures/wiki/User-Interview-Stage1)
