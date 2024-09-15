@@ -4,11 +4,9 @@ Further narrow the scope of the concept by focusing on specific interactions wit
 
 ## Reflection on the feedback
 
-Our team formulated two revisions to the concept in response to the feedback we received from the tutor. 
+Our team formulated two revisions to the concept in response to the feedback we received from the tutor that let the user have more interaction with the kitchen environment and also directly impact the other persons cooking. 
 
-1. AR Glasses
-
-2. POV Camera
+We considerred IOT possibilities but have yet to find 
 
 ## Possible Design improvement
 ### AR features
