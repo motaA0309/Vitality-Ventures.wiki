@@ -23,3 +23,5 @@ Another idea is to use multiple cameras in the kitchen environment. These could 
 Incorporating physical sensors into the kitchen could provide real-time data on temperature, timing, or ingredient measurements. These sensors could help users monitor their partner's cooking process, offering more precise guidance and feedback.
 
 ## Existing Solutions
+
+Will add videos
