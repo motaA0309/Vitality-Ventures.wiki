@@ -1,10 +1,10 @@
 ## Feedback we got
 
-Further narrow the scope of the concept by focusing on specific interactions within the home cooking space and making them more interactive through social and mobile means. Consider whether we wanted to make a socially driven experience or focus more on the instructional/educational aspects of the concept. The tutor spoke about having more meaningful interaction modes within the activity itself such as being able to direct the other person through not only through audio-visual. 
+We were advised to narrow the scope of the concept by focusing on specific interactions within the home cooking space and making these interactions more engaging through social and mobile platforms. The feedback suggested that we consider whether to create a socially-driven experience or to focus on instructional and educational aspects of the concept. Our tutor emphasized creating more meaningful interaction modes during the cooking activity itself, beyond just audio-visual communication, potentially by incorporating other sensory or interactive elements.
 
 ## Reflection on the feedback
 
-We had a long discussion regarding which direction we wanted to take our concept, followed by a brainstorm to help bring these ideas "into concept". Our team formulated two revisions in response to the feedback we received from the tutor that allow the users more interaction with the kitchen environment and more effectively be able impact their partners cooking. 
+Our brainstorming led us to three key ideas that help focus the concept and elevate the level of interaction between users. These ideas are designed to provide more dynamic interaction opportunities, offering users a more immersive and engaging experience while cooking together.
 
 ## Possible Design improvement
 
@@ -12,14 +12,14 @@ We came up with three ideas that help narrow the focus of our concept and help w
 
 ### AR features
 
-AR glasses could be used to incorporate the existing 
+One possible improvement is to integrate augmented reality (AR) glasses. These could be used to display cooking instructions, highlight ingredients or utensils, and provide real-time feedback, enabling users to interact with the kitchen environment in a more intuitive and engaging way.
 
 ### Mulitple Cameras
 
-
+Another idea is to use multiple cameras in the kitchen environment. These could offer different views and angles of the cooking process, enhancing the user's ability to assist their partner and guide them through the recipe. This would create a more immersive and interactive experience for both participants.
 
 ### Physical sensors
 
-
+Incorporating physical sensors into the kitchen could provide real-time data on temperature, timing, or ingredient measurements. These sensors could help users monitor their partner's cooking process, offering more precise guidance and feedback.
 
 ## Existing Solutions
