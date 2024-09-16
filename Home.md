@@ -15,9 +15,9 @@ Custom Menu or Pre-set Recipe: Users can either define a custom menu or choose f
 Step-by-Step Guidance: The app presents each step of the recipe in sequence via pop-up windows, making it easy to follow along.
 ### Interactive Cooking Processes:
 
-**Process A:** Teaching Each Other: If some participants complete a step while others lag behind, the app encourages peer teaching. Completed participants can guide others using live camera focus on the food they're working on.
-**Process B:** Celebration or Fun Battle: Once all participants complete a step, the app plays a celebration animation or fun mini-battle, turning cooking into a playful, competitive experience.
-**Process C:** Photo and Reflection Session: After the recipe is completed, users are prompted to take a “photo session” to capture their final dish. They can add thoughts or reflections, which will be automatically shared with others as part of a shared album. This promotes a sense of achievement and happy memories.
+**Process A:** Teaching Each Other: If some participants complete a step while others lag behind, the app encourages peer teaching. Completed participants can guide others using live camera focus on the food they're working on. <br>
+**Process B:** Celebration or Fun Battle: Once all participants complete a step, the app plays a celebration animation or fun mini-battle, turning cooking into a playful, competitive experience. <br>
+**Process C:** Photo and Reflection Session: After the recipe is completed, users are prompted to take a “photo session” to capture their final dish. They can add thoughts or reflections, which will be automatically shared with others as part of a shared album. This promotes a sense of achievement and happy memories. <br>
 
 ## Potential future features
 * **Role-Playing as Ingredients:** Each user can choose an ingredient to represent, which ties into the chosen recipe. For instance, if the recipe calls for tomatoes or cabbage, the app assigns each participant as that ingredient. This adds a playful, creative element to the cooking process.
