@@ -1,7 +1,7 @@
 # Table of Contents
 [Home](./)
 ## Ethical Considerations
- * [Ethical Considerations]I(https://github.com/motaA0309/Vitality-Ventures/wiki/Ethical-Considerations)
+ * [Ethical Considerations](https://github.com/motaA0309/Vitality-Ventures/wiki/Ethical-Considerations)
 ## Stand-up One (Week 8)
  * [Stand-up One](https://github.com/motaA0309/Vitality-Ventures/wiki/Stand-Up-One)
 ### User Research
