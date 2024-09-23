@@ -9,12 +9,12 @@ This concept aims to transform the often solitary task of cooking into a collabo
 ### Simultaneous Cooking with Family or Friends: 
 Users can cook together with their family or friends remotely, interacting in real time. Multiple participants will appear on the screen as animated ingredient characters, like tomatoes or wombok, personalized with users' faces using camera filters—similar to popular social media effects.
 
-### Collaborative Recipe Completion:
+## Initial Design Concept Based on Real-time Video and Audio Feeds:
 
 Custom Menu or Pre-set Recipe: Users can either define a custom menu or choose from pre-set recipes. The app will guide them through each step of the cooking process.
 Step-by-Step Guidance: The app presents each step of the recipe in sequence via pop-up windows, making it easy to follow along.
-### Interactive Cooking Processes:
 
+### Interactive Cooking Processes:
 **Process A:** Teaching Each Other: If some participants complete a step while others lag behind, the app encourages peer teaching. Completed participants can guide others using live camera focus on the food they're working on. <br>
 **Process B:** Celebration or Fun Battle: Once all participants complete a step, the app plays a celebration animation or fun mini-battle, turning cooking into a playful, competitive experience. <br>
 **Process C:** Photo and Reflection Session: After the recipe is completed, users are prompted to take a “photo session” to capture their final dish. They can add thoughts or reflections, which will be automatically shared with others as part of a shared album. This promotes a sense of achievement and happy memories. <br>
@@ -23,6 +23,11 @@ Step-by-Step Guidance: The app presents each step of the recipe in sequence via 
 * **Role-Playing as Ingredients:** Each user can choose an ingredient to represent, which ties into the chosen recipe. For instance, if the recipe calls for tomatoes or cabbage, the app assigns each participant as that ingredient. This adds a playful, creative element to the cooking process.
 * **Recipe Match for New Social Connections:** The app features a recipe-matching session that pairs users with others based on similar cooking preferences or goals, helping them make new social connections while cooking.
 * **Automatic Video Generation:** The app creates short, humorous videos from the shared photos, allowing users to relive the experience. These videos keep users engaged and provide a fun way to stay in a positive mindset.
+
+## Improved interactive method with AR technology
+Design Concept: 
+Interactive method:
+
 
 ## Domain & Context
 ## Target Audience
@@ -33,7 +38,7 @@ The target audience group is student who just leave home to university. Since th
 <br>
 **DOI Link: https://dl.acm.org/doi/10.1145/3533390**
 
-**Abstract: ** The experience of a college education not only opens a gateway to new possibilities but also challenges students in a variety of ways, such as adjusting to a new environment, living apart from family—many for the first time—and adapting to more extensive academic workload. Such challenges often lead to college students adopting unhealthy eating behaviours, such as irregular eating patterns and junk food consumption. Unhealthy eating behaviour is often associated with a variety of mental well-being concerns such as depression, anxiety, stress, and mood
+**Abstract:** The experience of a college education not only opens a gateway to new possibilities but also challenges students in a variety of ways, such as adjusting to a new environment, living apart from family—many for the first time—and adapting to more extensive academic workload. Such challenges often lead to college students adopting unhealthy eating behaviours, such as irregular eating patterns and junk food consumption. Unhealthy eating behaviour is often associated with a variety of mental well-being concerns such as depression, anxiety, stress, and mood
 
 ## Plan of work
 
