@@ -25,8 +25,12 @@ Step-by-Step Guidance: The app presents each step of the recipe in sequence via 
 * **Automatic Video Generation:** The app creates short, humorous videos from the shared photos, allowing users to relive the experience. These videos keep users engaged and provide a fun way to stay in a positive mindset.
 
 ## Improved interactive method with AR technology
-Design Concept: 
-Interactive method:
+### Design Concept: 
+After our initial discussion with the tutor about the design concept, two key areas for improvement were identified. First, the scope of the design's target was too broad. Initially, the design aimed to help users learn how to create their desired recipes, while also using mobile and social technologies to maintain connections with people from their previous location and match them with nearby individuals to help build new social networks.
+
+As a result, we decided to narrow the focus of the design to teaching users the methods and processes of making recipes. Through brainstorming and discussion, our group ultimately established an improved design plan that enhances the original concept by incorporating "augmented reality" (AR) to optimize the use of in-app pop-ups. By adding more realistic guidance and engaging animations, the application will provide users with immersive step-by-step instructions, explaining how to handle ingredients, use kitchen tools, and more, making it easier for them to learn how to cook effectively.
+
+### Detailed interaction design
 
 
 ## Domain & Context
