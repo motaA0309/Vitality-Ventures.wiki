@@ -31,7 +31,7 @@ The target audience group is student who just leave home to university. Since th
 ### Literature sources
 **Food, Mood, Context: Examining College Students’ Eating Context and Mental Well-being**
 <br>
-**DOI Link: https://dl.acm.org/doi/10.1145/3533390 **
+**DOI Link: https://dl.acm.org/doi/10.1145/3533390**
 
 **Abstract: ** The experience of a college education not only opens a gateway to new possibilities but also challenges students in a variety of ways, such as adjusting to a new environment, living apart from family—many for the first time—and adapting to more extensive academic workload. Such challenges often lead to college students adopting unhealthy eating behaviours, such as irregular eating patterns and junk food consumption. Unhealthy eating behaviour is often associated with a variety of mental well-being concerns such as depression, anxiety, stress, and mood
 
