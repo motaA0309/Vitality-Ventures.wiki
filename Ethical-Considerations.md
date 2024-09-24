@@ -5,8 +5,7 @@ Frameworks are not a to-do list, but a this-might-be-worth-doing list.
 
 
 ## Chosen Framework
-### Tangible Interaction Framework
-<br>
+### Tangible Interaction Framework <br>
 **Framwork Intro** <br> 
 <br>
 **Title:** Getting a grip on tangible interaction: a framework on physical space and social interaction <br>
