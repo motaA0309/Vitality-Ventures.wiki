@@ -7,8 +7,7 @@ Frameworks are not a to-do list, but a this-might-be-worth-doing list.
 ## Chosen Framework
 ### Tangible Interaction Framework <br>
 
-![](https://docs.google.com/forms/d/e/1FAIpQLSdYJZ6hyYifDKu6aBl10immgNogM03Gk_ssiMAGe9uPDufbKw/viewform?usp=sf_link)
-![](https://docs.google.com/forms/d/e/1FAIpQLSdYJZ6hyYifDKu6aBl10immgNogM03Gk_ssiMAGe9uPDufbKw/viewform?usp=sf_link)
+<img width="300px" alt="npcChange" src="https://github.com/motaA0309/Vitality-Ventures/blob/main/tangible%20interaction.png">
 **Title:** Getting a grip on tangible interaction: a framework on physical space and social interaction   <br>
 **DOI Link:** https://doi.org/10.1145/1124772.1124838 <br>
 _**Abstact:**_ Our current understanding of human interaction with hybrid or augmented environments is very limited. Here we focus on 'tangible interaction', denoting systems that rely on embodied interaction, tangible manipulation, physical representation of data, and embeddedness in real space. This synthesis of prior 'tangible' definitions enables us to address a larger design space and to integrate approaches from different disciplines. We introduce a framework that focuses on the interweaving of the material/physical and the social, contributes to understanding the (social) user experience of tangible interaction, and provides concepts and perspectives for considering the social aspects of tangible interaction. This understanding lays the ground for evolving knowledge on collaboration-sensitive tangible interaction design. Lastly, we analyze three case studies, using the framework, thereby illustrating the concepts and demonstrating their utility as analytical tools.
