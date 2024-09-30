@@ -48,6 +48,7 @@ Expanding on this concept, the design is versatile and can be utilized in variou
 In a home kitchen, users can receive real-time guidance from a remote partner, who may assist in recipe navigation, ingredient preparation, or troubleshooting. The AR system provides visual overlays, guiding users step by step through cooking instructions, while the remote partner can watch the process, offer feedback, and suggest improvements. This creates an interactive, immersive cooking environment, even if both users are in different locations.
 
 In more communal settings like public BBQs or group cooking events, the AR system enhances the social aspect of cooking. Multiple participants can follow along with the same recipe, each receiving individual instruction through their AR interface. The remote cooking partner can assist several users at once, making it ideal for cooking classes or demonstrations where instructors can monitor progress and offer guidance without physically being present.
+
 ## Target Audience
 The target audience group is student who just leave home to university. Since they are more likely to need to learn how to cook for themselves and take care of themselves. Many of this group will miss the food that their family and relatives used to make and be able to eat previous familiar food. <br>
 
@@ -57,6 +58,36 @@ The target audience group is student who just leave home to university. Since th
 **DOI Link: https://dl.acm.org/doi/10.1145/3533390**
 
 **Abstract:** The experience of a college education not only opens a gateway to new possibilities but also challenges students in a variety of ways, such as adjusting to a new environment, living apart from family—many for the first time—and adapting to more extensive academic workload. Such challenges often lead to college students adopting unhealthy eating behaviours, such as irregular eating patterns and junk food consumption. Unhealthy eating behaviour is often associated with a variety of mental well-being concerns such as depression, anxiety, stress, and mood
+### User persona
+ Lina Chen
+Age: 22
+* Location: Berlin, Germany (Originally from Shanghai, China)
+* Occupation: International University Student (Engineering)
+* Tech Comfort Level: High
+* Personality: Social, family-oriented, independent
+
+**Background:**
+
+Lina is an international student studying in Germany, away from her close-knit family in Shanghai. She misses the family meals and cooking sessions with her mom. Lina is still getting used to cooking on her own and struggles with balancing school, social life, and preparing meals. She often feels disconnected from home and finds cooking alone isolating.
+
+**Goals:**
+* Stay connected with her family while living abroad.
+* Improve her cooking skills with guidance from her mother.
+* Make the activity more enjoyable and social.
+
+**Frustrations:**
+Misses the emotional connection with her family, especially during mealtime.
+* Finds it difficult to follow recipes independently without someone to guide her.
+* Experiences homesickness, especially around food preparation.
+
+**Needs:**
+* A tool to make cooking more interactive, social, and fun.
+* Real-time help and tips from her mom or friends while cooking.
+* A way to share the experience of preparing family recipes together, even from afar.
+
+**How AR Kitchen Aid Can Help:**
+Lina can use the AR tool to connect with her mom back in Shanghai, following family recipes in real-time. The AR system overlays step-by-step instructions, while her mom’s virtual avatar gives her tips. With built-in video chat and gaze control, Lina can cook hands-free and share the experience, making her feel more connected and less homesick.
+
 
 ## Plan of work
 
