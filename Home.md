@@ -73,7 +73,29 @@ The target audience group is student who just leave home to university. Since th
 
 
 ## Design & Implementation Methods
+User research and design methods can be employed in our project:
 
+**Usability Testing:** This method is essential for evaluating how well the interface prompts and feedback systems work. By assessing user interactions, it ensures that the interface is intuitive, promotes user engagement, and encourages positive behavioral changes. A classic resource on this topic is "Don't Make Me Think" by Steve Krug, which could provide further insights into usability testing principles.
+
+**Heuristic Evaluation:** This involves assessing the interface based on predefined usability principles, like User Control and Freedom, to ensure that users can manage and customize their experiences. Jakob Nielsen's "10 Usability Heuristics for User Interface Design" is an excellent foundational resource for this evaluation method.
+
+**Participatory Design:** This user-centered design method involves directly involving target users (in this case, adolescents) in the design process to ensure that the solution fits their specific needs. You can explore "Designing for the Digital Age" by Kim Goodwin for further details on participatory design.
+
+**User Experience (UX) Testing:** UX testing examines how users interact with a product in real-world settings. It ensures that the design is both practical and effective in achieving its intended outcomes. For further study, "The Elements of User Experience" by Jesse James Garrett is a recommended read.
+
+**Task Analysis:** This method is crucial in determining if the interface meets the needs of diverse user groups by breaking down tasks users must complete and optimizing the design to support those tasks effectively.
+
+**Storyboarding:** Storyboarding visualizes user interactions with design solutions. This method facilitates team collaboration and a deeper exploration of user scenarios and behaviors, which helps shape design decisions. For more on this, "Storyboarding: A Critical Review" by Shawn L. McKinney is a useful academic paper.
+
+**Low-Fidelity Prototypes**: These include wireframes or paper prototypes that allow for early-stage testing of the design, helping teams identify and fix potential usability issues before investing in high-fidelity development. You may find "The Lean Product Playbook" by Dan Olsen insightful regarding prototype iteration.
+
+**HCI Testing Methods:** These methods include usability testing, think-aloud protocols, and cognitive walkthroughs. They are effective in analyzing whether the design is user-friendly and easy to learn. For a more in-depth exploration of these methods, you can check out "Research Methods in Human-Computer Interaction" by Jonathan Lazar.
+
+**Interviews:** Collecting qualitative data about users’ dietary habits and exercise routines to inform the design process. A good complement to this research approach is "The Craft of Research" by Wayne Booth et al.
+
+**Observations:** Conducting observations in environments like university food courts, gyms, and kitchens can help identify real-world behaviors that inform design adjustments. "Field Notes in Ethnographic Research" by Roger Sanjek may provide additional guidance on this method.
+
+**Diary Studies:** This method helps gather long-term data on user behaviors and perceptions by having participants keep daily logs. You can refer to "Diary Methods: Understanding Qualitative Research" by Lauri L. Hyers for a more thorough understanding.
 
 
 ## Ethical Considerations
