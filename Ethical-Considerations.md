@@ -7,6 +7,8 @@ Frameworks are not a to-do list, but a this-might-be-worth-doing list.
 ## Chosen Framework
 ### Tangible Interaction Framework <br>
 
+![](https://docs.google.com/forms/d/e/1FAIpQLSdYJZ6hyYifDKu6aBl10immgNogM03Gk_ssiMAGe9uPDufbKw/viewform?usp=sf_link)
+![](https://docs.google.com/forms/d/e/1FAIpQLSdYJZ6hyYifDKu6aBl10immgNogM03Gk_ssiMAGe9uPDufbKw/viewform?usp=sf_link)
 **Title:** Getting a grip on tangible interaction: a framework on physical space and social interaction   <br>
 **DOI Link:** https://doi.org/10.1145/1124772.1124838 <br>
 _**Abstact:**_ Our current understanding of human interaction with hybrid or augmented environments is very limited. Here we focus on 'tangible interaction', denoting systems that rely on embodied interaction, tangible manipulation, physical representation of data, and embeddedness in real space. This synthesis of prior 'tangible' definitions enables us to address a larger design space and to integrate approaches from different disciplines. We introduce a framework that focuses on the interweaving of the material/physical and the social, contributes to understanding the (social) user experience of tangible interaction, and provides concepts and perspectives for considering the social aspects of tangible interaction. This understanding lays the ground for evolving knowledge on collaboration-sensitive tangible interaction design. Lastly, we analyze three case studies, using the framework, thereby illustrating the concepts and demonstrating their utility as analytical tools.
@@ -15,7 +17,7 @@ _**Abstact:**_ Our current understanding of human interaction with hybrid or aug
 _**Why this Framework is suitable for this project?**_ <br> 
 Frameworks provide a structured approach, helping to organize complex considerations such as user behavior and interface flow, ensuring a seamless experience across devices. They also allow designers to work more efficiently by leveraging best practices from previous successful projects, enabling focus on unique features rather than starting from scratch.
 
-For our current design concept, which involves the AR (
+For our current design concept, which involves the AR (Augmented Reality) technology, which means more physical and digital elements will be combined together to render a interactive process to users
 
 ## Framework Section
 ### Theme: Tangible Manipulation (TM)
@@ -23,3 +25,8 @@ For our current design concept, which involves the AR (
 ### Embodied Facilitation (EF)
 
 ### Expressive Representation (ER)
+Expressive Representation focuses on the material and digital representations employed by tangible interaction systems, their expressiveness and legibility. Often hybrid representations combine material and digital elements, each with distinct representational qualities, in interaction we ‘read’ and interpret representations, act on and modify them.
+
+
+
+
