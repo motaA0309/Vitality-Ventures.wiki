@@ -73,8 +73,11 @@ The target audience group is student who just leave home to university. Since th
 
 
 ## Design & Implementation Methods
-## Ethical Considerations
 
+
+
+## Ethical Considerations
+_**https://github.com/motaA0309/Vitality-Ventures/wiki/Ethical-Considerations**_
 ## Team Intro
 * Chong Xue is our expert in understanding what users need and coming up with creative ideas. He has strong experience in HCI design and is great at leading our team discussions and presentations.
 * Xinyi Liao is our design expert. She will make sure our project looks good and is easy to use. She is also skilled in research and documentation, keeping everything organised.
