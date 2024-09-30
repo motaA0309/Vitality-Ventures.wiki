@@ -28,14 +28,17 @@ For our current design concept, which involves the AR (Augmented Reality) techno
 Expressive Representation focuses on the material and digital representations employed by tangible interaction systems, their expressiveness and legibility. Often hybrid representations combine material and digital elements, each with distinct representational qualities, in interaction we ‘read’ and interpret representations, act on and modify them.
 
 Here the main concepts are:
+<br>
 **Representational significance:** _Are representations meaningful and have long-lasting importance? Are physcial and digital representations of the same strength and salience?_
-
+<br>
 In our design, representations carry significant and lasting meaning, as AR visual overlays and animations provide a tangible and interactive way to engage with recipes. These digital representations, like ingredient handling and cooking techniques, are just as strong and salient as physical ones, ensuring a deep learning experience that enhances both memory retention and skill acquisition. <br> Regarding the digital AR ingredients avatars, these elements have different functions with the physical representations, which can display interesting animations and cheer for users, increasing the fun of cooking and confidence of users to maintain a stable and good attitude of users. 
 
 **Externalization:** _Can users think and talk with or through objects, using them as props to act with? Do they give discussions a focus and provide a record of decisions?_
+<br>
 Users are encouraged to think and communicate through objects, whether physical or digital. By interacting with ingredients and tools in a virtual environment, they externalize their thought processes. The AR guides serve as both a focus for discussion and a visual record of each decision made in the cooking process, helping participants stay connected and aligned.
 
 **Perceived Coupling:** _Is there a clear link between what you do and what happens? Are physical and digital representations seemingly naturally coupled?_
+<br>
 Our system creates a clear and intuitive link between users' actions and their results. Physical actions, such as chopping vegetables or stirring a pot, are naturally paired with digital instructions and animations, making the transition between physical and virtual representations seamless. Both users, whether actively cooking or remotely guiding, will perceive this coupling as fluid, enhancing their overall cooking experience.
 
 
