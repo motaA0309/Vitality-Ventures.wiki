@@ -36,8 +36,18 @@ Step-by-Step Guidance: The app presents each step of the recipe in sequence via 
 * **Recipe Match for New Social Connections:** The app features a recipe-matching session that pairs users with others based on similar cooking preferences or goals, helping them make new social connections while cooking.
 * **Automatic Video Generation:** The app creates short, humorous videos from the shared photos, allowing users to relive the experience. These videos keep users engaged and provide a fun way to stay in a positive mindset.
 
-
 ## Domain & Context
+The design concept for the collaborative AR cooking experience emerges from the growing trend of remote interactions, where individuals can learn, cook, and engage in real-time despite physical distance. In the context of this domain, the focus is on leveraging augmented reality (AR) technology to bridge gaps between physical presence and virtual collaboration. The goal is to create a rich, interactive, and engaging learning environment where users can e
+
+This design fits into the broader context of remote learning and collaborative experiences. Cooking, which traditionally requires hands-on learning and shared experiences, becomes accessible through AR, where users can virtually interact with recipes and ingredients. The idea is to facilitate real-time recipe sharing and step-by-step guidance with visual overlays, ensuring users follow the same steps regardless of their location. The use of AR avatars, real-time voice communication, and ingredient substitution suggestions further enhances the experience, making it educational.
+
+The intended physical environment for this design is primarily kitchen spaces or similar areas, such as public barbecue stations. Since the focus of our design is to help users learn and master new recipes through remote communication and AR technology, the application is mainly used in the home kitchen setting.
+
+Expanding on this concept, the design is versatile and can be utilized in various cooking environments. While the home kitchen is the most common location, the AR cooking system can also be applied in shared spaces such as public BBQ areas, cooking schools, community kitchens, or even outdoor kitchens during social gatherings. This flexibility allows users to engage in a collaborative cooking experience, whether they are preparing a meal at home or participating in a group activity.
+
+In a home kitchen, users can receive real-time guidance from a remote partner, who may assist in recipe navigation, ingredient preparation, or troubleshooting. The AR system provides visual overlays, guiding users step by step through cooking instructions, while the remote partner can watch the process, offer feedback, and suggest improvements. This creates an interactive, immersive cooking environment, even if both users are in different locations.
+
+In more communal settings like public BBQs or group cooking events, the AR system enhances the social aspect of cooking. Multiple participants can follow along with the same recipe, each receiving individual instruction through their AR interface. The remote cooking partner can assist several users at once, making it ideal for cooking classes or demonstrations where instructors can monitor progress and offer guidance without physically being present.
 ## Target Audience
 The target audience group is student who just leave home to university. Since they are more likely to need to learn how to cook for themselves and take care of themselves. Many of this group will miss the food that their family and relatives used to make and be able to eat previous familiar food. <br>
 
