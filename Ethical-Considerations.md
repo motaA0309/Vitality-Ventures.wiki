@@ -7,7 +7,8 @@ Frameworks are not a to-do list, but a this-might-be-worth-doing list.
 ## Chosen Framework
 ### Tangible Interaction Framework <br>
 
-<img width="300px" alt="npcChange" src="https://github.com/motaA0309/Vitality-Ventures/blob/main/tangible%20interaction.png">
+<img width="600px" alt="Tangible interaction framework" src="https://github.com/motaA0309/Vitality-Ventures/blob/main/tangible%20interaction.png">
+
 **Title:** Getting a grip on tangible interaction: a framework on physical space and social interaction   <br>
 **DOI Link:** https://doi.org/10.1145/1124772.1124838 <br>
 _**Abstact:**_ Our current understanding of human interaction with hybrid or augmented environments is very limited. Here we focus on 'tangible interaction', denoting systems that rely on embodied interaction, tangible manipulation, physical representation of data, and embeddedness in real space. This synthesis of prior 'tangible' definitions enables us to address a larger design space and to integrate approaches from different disciplines. We introduce a framework that focuses on the interweaving of the material/physical and the social, contributes to understanding the (social) user experience of tangible interaction, and provides concepts and perspectives for considering the social aspects of tangible interaction. This understanding lays the ground for evolving knowledge on collaboration-sensitive tangible interaction design. Lastly, we analyze three case studies, using the framework, thereby illustrating the concepts and demonstrating their utility as analytical tools.
@@ -25,6 +26,17 @@ For our current design concept, which involves the AR (Augmented Reality) techno
 
 ### Expressive Representation (ER)
 Expressive Representation focuses on the material and digital representations employed by tangible interaction systems, their expressiveness and legibility. Often hybrid representations combine material and digital elements, each with distinct representational qualities, in interaction we ‘read’ and interpret representations, act on and modify them.
+
+Here the main concepts are:
+**Representational significance:** _Are representations meaningful and have long-lasting importance? Are physcial and digital representations of the same strength and salience?_
+
+In our design, representations carry significant and lasting meaning, as AR visual overlays and animations provide a tangible and interactive way to engage with recipes. These digital representations, like ingredient handling and cooking techniques, are just as strong and salient as physical ones, ensuring a deep learning experience that enhances both memory retention and skill acquisition. <br> Regarding the digital AR ingredients avatars, these elements have different functions with the physical representations, which can display interesting animations and cheer for users, increasing the fun of cooking and confidence of users to maintain a stable and good attitude of users. 
+
+**Externalization:** _Can users think and talk with or through objects, using them as props to act with? Do they give discussions a focus and provide a record of decisions?_
+Users are encouraged to think and communicate through objects, whether physical or digital. By interacting with ingredients and tools in a virtual environment, they externalize their thought processes. The AR guides serve as both a focus for discussion and a visual record of each decision made in the cooking process, helping participants stay connected and aligned.
+
+**Perceived Coupling:** _Is there a clear link between what you do and what happens? Are physical and digital representations seemingly naturally coupled?_
+Our system creates a clear and intuitive link between users' actions and their results. Physical actions, such as chopping vegetables or stirring a pot, are naturally paired with digital instructions and animations, making the transition between physical and virtual representations seamless. Both users, whether actively cooking or remotely guiding, will perceive this coupling as fluid, enhancing their overall cooking experience.
 
 
 
