@@ -9,6 +9,18 @@ This concept aims to transform the often solitary task of cooking into a collabo
 ### Simultaneous Cooking with Family or Friends: 
 Users can cook together with their family or friends remotely, interacting in real time. Multiple participants will appear on the screen as animated ingredient characters, like tomatoes or wombok, personalized with users' faces using camera filters—similar to popular social media effects.
 
+## Improved interactive method with AR technology
+### Design Concept: 
+After our initial discussion with the tutor about the design concept, two key areas for improvement were identified. First, the scope of the design's target was too broad. Initially, the design aimed to help users learn how to create their desired recipes, while also using mobile and social technologies to maintain connections with people from their previous location and match them with nearby individuals to help build new social networks.
+
+As a result, we decided to narrow the focus of the design to teaching users the methods and processes of making recipes. Through brainstorming and discussion, our group ultimately established an improved design plan that enhances the original concept by incorporating "augmented reality" (AR) to optimize the use of in-app pop-ups. By adding more realistic guidance and engaging animations, the application will provide users with immersive step-by-step instructions, explaining how to handle ingredients, use kitchen tools, and more, making it easier for them to learn how to cook effectively.
+
+### Detailed interaction design
+Our idea is that when one user is learning to prepare a new recipe while wearing AR equipment, another user can guide and observe the process remotely through the mobile application through the shared view of AR device . The user wearing the AR device will receive pop-up animations demonstrating how to handle ingredients and use kitchen tools, while the remote user can select pre-existing animations or provide real-time verbal instructions with enhanced clarity. This collaborative interaction is facilitated by AR technology, creating a dynamic and engaging cooking experience.
+
+The key features of this collaborative AR cooking experience include real-time recipe sharing, allowing users to follow the same recipe simultaneously, regardless of their location. Step-by-step AR instructions provide visual overlays to guide cooking steps in real time. Gaze control offers hands-free navigation to pause, skip, or replay instructions using eye movements. A virtual chef avatar assists users, and ingredient substitution suggestions are provided based on available items. Integrated voice communication enables real-time discussion during cooking, while progress syncing ensures that all participants stay on the same step. Finally, virtual feedback allows users to share reactions or tips throughout the session, making the entire process more interactive and enjoyable.
+
+
 ## Initial Design Concept Based on Real-time Video and Audio Feeds:
 
 Custom Menu or Pre-set Recipe: Users can either define a custom menu or choose from pre-set recipes. The app will guide them through each step of the cooking process.
@@ -23,17 +35,6 @@ Step-by-Step Guidance: The app presents each step of the recipe in sequence via 
 * **Role-Playing as Ingredients:** Each user can choose an ingredient to represent, which ties into the chosen recipe. For instance, if the recipe calls for tomatoes or cabbage, the app assigns each participant as that ingredient. This adds a playful, creative element to the cooking process.
 * **Recipe Match for New Social Connections:** The app features a recipe-matching session that pairs users with others based on similar cooking preferences or goals, helping them make new social connections while cooking.
 * **Automatic Video Generation:** The app creates short, humorous videos from the shared photos, allowing users to relive the experience. These videos keep users engaged and provide a fun way to stay in a positive mindset.
-
-## Improved interactive method with AR technology
-### Design Concept: 
-After our initial discussion with the tutor about the design concept, two key areas for improvement were identified. First, the scope of the design's target was too broad. Initially, the design aimed to help users learn how to create their desired recipes, while also using mobile and social technologies to maintain connections with people from their previous location and match them with nearby individuals to help build new social networks.
-
-As a result, we decided to narrow the focus of the design to teaching users the methods and processes of making recipes. Through brainstorming and discussion, our group ultimately established an improved design plan that enhances the original concept by incorporating "augmented reality" (AR) to optimize the use of in-app pop-ups. By adding more realistic guidance and engaging animations, the application will provide users with immersive step-by-step instructions, explaining how to handle ingredients, use kitchen tools, and more, making it easier for them to learn how to cook effectively.
-
-### Detailed interaction design
-Our idea is that when one user is learning to prepare a new recipe while wearing AR equipment, another user can guide and observe the process remotely through the application. The user wearing the AR device will receive pop-up animations demonstrating how to handle ingredients and use kitchen tools, while the remote user can select pre-existing animations or provide real-time verbal instructions with enhanced clarity. This collaborative interaction is facilitated by AI technology, creating a dynamic and engaging cooking experience.
-
-The key features of this collaborative AR cooking experience include real-time recipe sharing, allowing users to follow the same recipe simultaneously, regardless of their location. Step-by-step AR instructions provide visual overlays to guide cooking steps in real time. Gaze control offers hands-free navigation to pause, skip, or replay instructions using eye movements. A virtual chef avatar assists users, and ingredient substitution suggestions are provided based on available items. Integrated voice communication enables real-time discussion during cooking, while progress syncing ensures that all participants stay on the same step. Finally, virtual feedback allows users to share reactions or tips throughout the session, making the entire process more interactive and enjoyable.
 
 
 ## Domain & Context
