@@ -1,5 +1,6 @@
 # Table of Contents
 [Home](./)
+[Design Progress Overview](https://github.com/motaA0309/Vitality-Ventures/wiki/1000-Words-Design-Progress-Overview)
 ## Ethical Considerations
  * [Ethical Considerations](https://github.com/motaA0309/Vitality-Ventures/wiki/Ethical-Considerations)
 ## Stand-up One (Week 8)
