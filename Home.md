@@ -88,6 +88,11 @@ Misses the emotional connection with her family, especially during mealtime.
 **How AR Kitchen Aid Can Help:**
 Lina can use the AR tool to connect with her mom back in Shanghai, following family recipes in real-time. The AR system overlays step-by-step instructions, while her mom’s virtual avatar gives her tips. With built-in video chat and gaze control, Lina can cook hands-free and share the experience, making her feel more connected and less homesick.
 
+## Other stakeholders
+Kitchen arichetual designer
+Kitchen interior designer
+Manufacturer/company of kitchen electronics
+Manufacturer/company of outdoor kitchen appliance
 
 ## Plan of work
 
