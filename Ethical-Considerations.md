@@ -29,9 +29,16 @@ The concept of Spatial Interaction (SI) focuses on how users interact with tangi
 The AR cooking experience would create a virtual shared kitchen where family members or friends can interact. The kitchen becomes a meaningful, inhabited space, enabling real-time collaboration, despite being in different locations.
 
 <br> **Configurable Materials**: _The ability to rearrange objects or body positions to explore space._ <br> 
+Users can rearrange virtual tools or ingredients to personalize their space. For example, they could move items on their cooking surface, and the system recognizes these actions to guide the cooking process. Or they could move individual elements of the recipe display to clear up their visual space and allow for better clarity of the stove top or chopping board.
+
 <br> **Non-fragmented Visibility**: _Ensuring everyone can see and follow actions seamlessly._ <br> 
+Users can seamlessly track the chef's progress in real time, observing actions like ingredient additions and techniques without any delays. To further enhance collaboration, the point highlight feature allows users to pinpoint specific areas in 3D space, drawing attention to ingredients or steps for feedback. This functionality helps clarify instructions, minimizing confusion and ensuring both users stay aligned throughout the cooking process.
+
 <br> **Full-Body Interaction**: _Encouraging the use of the whole body in interactions._ <br> 
+The point highlight feature enables users to interact with 3D space by using their fingertips to effortlessly pinpoint specific ingredients, techniques, or outcomes during the cooking process. This makes it easier for their cooking partner to identify and focus on key elements, enhancing clarity and collaboration. Whether highlighting a step or ingredient, this feature simplifies visual communication, ensuring both users stay aligned throughout the cooking experience.
+
 <br> **Performative Action**: _Body movements conveying meaning and communication during interaction._ <br> 
+Movements like stirring or chopping can be exaggerated or expressive, creating a communicative function where family members guide and encourage each other through gthe cooking process, enhancing the social bond.
 
 ### Embodied Facilitation (EF)
 
