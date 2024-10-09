@@ -11,6 +11,8 @@ The Design Solution enables a primary user (a young individual living in a new l
 ## Process
 
 AR-based 3D courseware can solve the problems of time and space and one-sided presentation, and has advantages in terms of course presentation and learning interaction.
+> <img width="630" alt="compare2" src="https://github.com/motaA0309/Vitality-Ventures/blob/main/assets/pictures/stage1_storybard.jpg">
+
 ## Work Distribution Chart
 
 ## Future Design 
