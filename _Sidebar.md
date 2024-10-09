@@ -3,8 +3,9 @@
  * [Design Progress Overview](https://github.com/motaA0309/Vitality-Ventures/wiki/1000-Words-Design-Progress-Overview)
 ## Ethical Considerations
  * [Ethical Considerations](https://github.com/motaA0309/Vitality-Ventures/wiki/Ethical-Considerations)
-## Stand-up One (Week 8)
- * [Stand-up One](https://github.com/motaA0309/Vitality-Ventures/wiki/Stand-Up-One)
+## Stand-ups
+ * [Stand-up One(Week8)](https://github.com/motaA0309/Vitality-Ventures/wiki/Stand-Up-One)
+ * [Stand-up Two(Week10)](https://github.com/motaA0309/Vitality-Ventures/wiki/Stand-Up-One)
 ### User Research
  * [Interview](https://github.com/motaA0309/Vitality-Ventures/wiki/User-Interview-Stage1)
  * [Observation](https://github.com/motaA0309/Vitality-Ventures/wiki/User-Research-Observation-Stage1) 
