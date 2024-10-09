@@ -24,6 +24,7 @@ For our current design concept, which involves the AR (Augmented Reality) techno
 
 ### Spatial Interaction (SI)
 The concept of Spatial Interaction (SI) focuses on how users interact with tangible interfaces in physical space, using body movements and spatial perception. Key themes that are important to our project include:
+
 <br> **Inhabited Space**: _The importance of meaningful places where people and objects interact._ <br> 
 The AR cooking experience would create a virtual shared kitchen where family members or friends can interact. The kitchen becomes a meaningful, inhabited space, enabling real-time collaboration, despite being in different locations.
 
