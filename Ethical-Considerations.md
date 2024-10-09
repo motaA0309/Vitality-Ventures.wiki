@@ -24,11 +24,12 @@ For our current design concept, which involves the AR (Augmented Reality) techno
 
 ### Spatial Interaction (SI)
 The concept of Spatial Interaction (SI) focuses on how users interact with tangible interfaces in physical space, using body movements and spatial perception. Key themes that are important to our project include:
-##Inhabited Space: The importance of meaningful places where people and objects interact.##
-##Configurable Materials: The ability to rearrange objects or body positions to explore space.##
-##Non-fragmented Visibility: Ensuring everyone can see and follow actions seamlessly.##
-##Full-Body Interaction: Encouraging the use of the whole body in interactions.##
-##Performative Action: Body movements conveying meaning and communication during interaction.##
+<br> ## Inhabited Space: The importance of meaningful places where people and objects interact.## <br> 
+<br> ## Configurable Materials: The ability to rearrange objects or body positions to explore space.## <br> 
+<br> ## Non-fragmented Visibility: Ensuring everyone can see and follow actions seamlessly.## <br> 
+<br> ## Full-Body Interaction: Encouraging the use of the whole body in interactions.## <br> 
+<br> ## Performative Action: Body movements conveying meaning and communication during interaction.## <br> 
+
 ### Embodied Facilitation (EF)
 
 ### Expressive Representation (ER)
