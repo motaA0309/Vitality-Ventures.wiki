@@ -6,7 +6,7 @@
 
 ## Interface design
 ![app prototype](https://github.com/user-attachments/assets/b3374363-2d90-4153-a4d9-e9c124a07fed)
-Low fidelity prototyping for apps
+Low fidelity prototyping for app
 
 ## Paper Prototype
 ![3500 simple paper prototype](https://github.com/user-attachments/assets/7f81059d-9f4b-49eb-a143-6eb30808e54a)
