@@ -21,6 +21,16 @@ For our current design concept, which involves the AR (Augmented Reality) techno
 
 ## Framework Section
 ### Tangible Manipulation (TM)
+Tangible Manipulation (TM) focuses on bodily interaction with physical objects. In the Augmented Reality application, objects are virtual rather than physical, but they can still provide users with experience similar to physical objects. Key themes that are important to our project include:
+
+<br> **Haptic Direct Manipulation:** Can users grab, feel and move ‘the important elements’?
+While the AR application cannot provide real haptic feedback, it can provide alternative feedback through visual changes. For example, when a user presses the menu with a finger, though the user cannot physically feel the menu object, he or she can see the color change of the menu item, indicating that the finger has touched the menu item.
+
+<br> **Lightweight Interaction:** Can users proceed in small, experimental steps? Is there rapid feedback during interacting?
+The AR application can provide immediate feedback after the interaction to allow users to adjust their actions quickly. For example, the recipe menu allows users to tick a checkbox on each step to show the next step and untick the checkbox when users make a mistake. In this way, users can rapidly adjust their actions and decisions based on the feedback of the system.
+
+<br> **Isomorph Effects:** How easy is it to understand the relation between actions and their effects? Does the system provide powerful representations that transform the problem?
+The effect of users’ actions in the AR application is very intuitive and easy to understand. For example, when users click on the clock button, a cooking timer will start. The clock icon is closely related to time and is a good representation of the timer functionality. 
 
 ### Spatial Interaction (SI)
 The concept of Spatial Interaction (SI) focuses on how users interact with tangible interfaces in physical space, using body movements and spatial perception. Key themes that are important to our project include:
