@@ -58,7 +58,7 @@ Photographs, videos, and animations shared with others in the application requir
 **2. Social and cultural sensitivity**
 Apps transforming users into ingredients or cartoon characters may involve cultural, religious, or racial sensitivities. For example, some cultures may have taboos or special meanings for the representation of particular ingredients or characters, and improper use may cause offense or discrimination.
  
-3**. Health and behavioral impacts**
+**3. Health and behavioral impacts**
 Gamified cooking experiences guide user behavior, but may lead to an over-reliance on the cooking process, reduce the development of actual cooking skills, or even lead to uncritical attitudes towards the food preparation process, affecting dietary health.
 Prolonged use of such apps, especially with social interaction and competition, may lead to over-indulgence, affecting the user's real-life rhythms and health habits.
  
