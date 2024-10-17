@@ -41,6 +41,6 @@ In addition, the ingredients in the recipes are presented in the form of virtual
 
 This remote, real-time guidance not only helps Lina better master her cooking skills but also lets her feel her mother's care and support. Even thousands of miles away, Lina can still hear her mother's voice in the kitchen and feel the warmth of family companionship. This experience makes Lina feel more at ease in a foreign country, and cooking is no longer a lonely task.
 
-## New Storyboard
+## New Storyboard(stage 2)
 ![IMG_0551](https://github.com/user-attachments/assets/8b55d538-4b3b-461e-a7c9-27ddd40bc81c)
 
