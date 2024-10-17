@@ -51,18 +51,18 @@ The point highlight feature enables users to interact with 3D space by using the
 Movements like stirring or chopping can be exaggerated or expressive, creating a communicative function where family members guide and encourage each other through gthe cooking process, enhancing the social bond.
 
 ### Embodied Facilitation (EF)
-1. Privacy and data security
+**1. Privacy and data security**
 Our apps capture the user's face, body movements, or voice through the camera and convert this information into animated characters or other visualizations. The capture, storage, and processing of such data carries the risk of privacy breaches, especially when minors are involved or when used in a home environment.
 Photographs, videos, and animations shared with others in the application require explicit privacy safeguards, as failure to do so may result in the disclosure or unauthorized distribution of sensitive information.
  
-2. Social and cultural sensitivity
+**2. Social and cultural sensitivity**
 Apps transforming users into ingredients or cartoon characters may involve cultural, religious, or racial sensitivities. For example, some cultures may have taboos or special meanings for the representation of particular ingredients or characters, and improper use may cause offense or discrimination.
  
-3. Health and behavioral impacts
+3**. Health and behavioral impacts**
 Gamified cooking experiences guide user behavior, but may lead to an over-reliance on the cooking process, reduce the development of actual cooking skills, or even lead to uncritical attitudes towards the food preparation process, affecting dietary health.
 Prolonged use of such apps, especially with social interaction and competition, may lead to over-indulgence, affecting the user's real-life rhythms and health habits.
  
-4. Incentives and Rewards
+**4. Incentives and Rewards**
 Gamified incentives (e.g. points, leaderboards, unlocking new ingredients, etc.) may cause users to rely on external incentives, affecting their intrinsic motivation for cooking and healthy eating.
 In addition, apps may inappropriately utilize these incentives to induce users to spend more time or money on in-app purchases of virtual props, characters, or premium services.
 
