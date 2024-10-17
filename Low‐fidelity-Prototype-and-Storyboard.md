@@ -25,3 +25,22 @@ Storyboard version 1
 In prototype testing, we plan to validate the functionality and user experience of the prototype through user testing to ensure that it meets the needs of the target users and to identify potential issues. The tests will involve users who match the target profile and will be required to complete tasks including selecting recipes and synchronising cooking via the app. Each session is expected to last 30 minutes, and feedback will be gathered through paper-based low-fidelity prototypes and Figma display prototypes, along with interviews and observation notes.
 
 The testing will focus on observing user behaviour and difficulties encountered in completing the tasks, collecting user usage, operating time and feedback suggestions. We will refine users' opinions through qualitative analysis to provide a basis for subsequent design iterations. This test will help us to identify deficiencies in the design and provide guidance for the development of subsequent high-fidelity prototypes.
+
+# New Scenario and Storyboard
+
+According to the feedback we get and user testing, a new scenario and storyboard are generated.
+
+## New Scenario
+Lina is an international student who has just arrived in Berlin from China. She feels a bit lonely when she first arrives, especially when it comes to cooking, and she misses the flavors of home and her mother's guidance by her side.
+
+To alleviate this feeling of loneliness, Lina turned on our AR system and interacted virtually through AR glasses. Meanwhile, her mother in China uses a mobile app that allows her to see Lina's kitchen operation screen in real time. Through the AR system, Lina's mother was able to see her daughter's chopping and stir-frying process.
+
+When Lina encounters problems during the cooking process, her mother can make suggestions directly from her mobile phone, either in the form of voice or by pointing them out directly. For example, ‘This dish needs to be stir-fried for a while for the color to look better’ or ‘You can put in less seasoning’.
+
+In addition, the ingredients in the recipes are presented in the form of virtual cartoon characters. In this example, the system presents a recipe for sandwiches, and a cartoon image of a tomato appears in Lina's AR glasses to cheer her up.
+
+This remote, real-time guidance not only helps Lina better master her cooking skills but also lets her feel her mother's care and support. Even thousands of miles away, Lina can still hear her mother's voice in the kitchen and feel the warmth of family companionship. This experience makes Lina feel more at ease in a foreign country, and cooking is no longer a lonely task.
+
+## New Storyboard
+![IMG_0551](https://github.com/user-attachments/assets/8b55d538-4b3b-461e-a7c9-27ddd40bc81c)
+
