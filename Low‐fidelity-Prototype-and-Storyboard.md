@@ -6,7 +6,7 @@
 
 ## Interface design
 ![app prototype](https://github.com/user-attachments/assets/b3374363-2d90-4153-a4d9-e9c124a07fed)
-Low fidelity prototyping for app
+Low-fidelity prototyping for app
 
 ## Paper Prototype
 ![3500 simple paper prototype](https://github.com/user-attachments/assets/7f81059d-9f4b-49eb-a143-6eb30808e54a)
@@ -21,17 +21,12 @@ Low-fidelity prototype version 2
 ![3500 storyboard](https://github.com/user-attachments/assets/66da988c-4fb4-4a7e-bd95-d6388bfd2147)
 Storyboard version 1
 
-## Plan for Testing/Evaluation 
-In prototype testing, we plan to validate the functionality and user experience of the prototype through user testing to ensure that it meets the needs of the target users and to identify potential issues. The tests will involve users who match the target profile and will be required to complete tasks including selecting recipes and synchronising cooking via the app. Each session is expected to last 30 minutes, and feedback will be gathered through paper-based low-fidelity prototypes and Figma display prototypes, along with interviews and observation notes.
-
-The testing will focus on observing user behaviour and difficulties encountered in completing the tasks, collecting user usage, operating time and feedback suggestions. We will refine users' opinions through qualitative analysis to provide a basis for subsequent design iterations. This test will help us to identify deficiencies in the design and provide guidance for the development of subsequent high-fidelity prototypes.
-
 # New Scenario and Storyboard
 
 According to the feedback we get and user testing, a new scenario and storyboard are generated.
 
 ## New Scenario
-Lina is an international student who has just arrived in Berlin from China. She feels a bit lonely when she first arrives, especially when it comes to cooking, and she misses the flavors of home and her mother's guidance by her side.
+Lina is an international student who has just arrived in Berlin from China. She feels a bit lonely when she first arrives, especially when it comes to cooking, and she misses the flavours of home and her mother's guidance by her side.
 
 To alleviate this feeling of loneliness, Lina turned on our AR system and interacted virtually through AR glasses. Meanwhile, her mother in China uses a mobile app that allows her to see Lina's kitchen operation screen in real time. Through the AR system, Lina's mother was able to see her daughter's chopping and stir-frying process.
 
@@ -43,4 +38,9 @@ This remote, real-time guidance not only helps Lina better master her cooking sk
 
 ## New Storyboard(stage 2)
 ![IMG_0551](https://github.com/user-attachments/assets/8b55d538-4b3b-461e-a7c9-27ddd40bc81c)
+
+## Plan for Testing/Evaluation 
+In prototype testing, we plan to validate the functionality and user experience of the prototype through user testing to ensure that it meets the needs of the target users and to identify potential issues. The tests will involve users who match the target profile and will be required to complete tasks including selecting recipes and synchronising cooking via the app. Each session is expected to last 30 minutes, and feedback will be gathered through paper-based low-fidelity prototypes and Figma display prototypes, along with interviews and observation notes.
+
+The testing will focus on observing user behaviour and difficulties encountered in completing the tasks, collecting user usage, operating time and feedback suggestions. We will refine users' opinions through qualitative analysis to provide a basis for subsequent design iterations. This test will help us to identify deficiencies in the design and provide guidance for the development of subsequent high-fidelity prototypes.
 
