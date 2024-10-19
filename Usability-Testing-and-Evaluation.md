@@ -18,17 +18,48 @@ In a private kitchen environment in person with our testing team.
 ### Roles 
 A member of our testing team will role play as a close family member or friend who the chef wants to participate in the activity with. They will provide the chef with intermittent vocal feedback based on the video feed they receive in the web application coming from the POV of the chef. 
 
-## Usability Testing Steps
-1. We need to obtain consent from the tester that we will use the data collected to improve our product.
-2. The tester needs to start by wearing the AR glasses and run our prototype application on the glasses.
-3. One of our teammates need to act as the tester's family member using the mobile web app and guide the tester how to cook.
-4. The tester needs to click on the recipe menu on the right side and follow the steps to cook the meal. 
-5. The tester can check the ingredient list on the left side and grab actual ingredients below the list.  
-6. The tester can see hints and encouragement from the animated food ingredient characters.
-7. The tester can use the clock button to start a cooking timer.
-8. The tester will be told that there is a hand on the screen that simulates where the mobile app users taps on the screen.
-9. Once the tester finishes all the steps, a congratulation message will be prompted.
-10. The tester needs to take off the AR glasses and try features on the mobile web app.
+## Usability Testing Tasks
+### 1. Testing team provides feedback role-played as a family member or friend choosing a step to interrupt. 
+* Success Criteria: User is able to correctly remedy any mistake they have made in the recipe or easily identify what the partner is referring to. 
+* Time Allotment: 1 to 2 minutes.
 
-## Data Collected
+### 2. Testing team will check that the user intuitively understands the synchronized progression on the recipe steps. 
+* Success Criteria: User does not lose track of which step they are on and there are smooth transitions after each progression. 
+* Time Allotment: 3 minutes. 
 
+### 3. Ask the users to share their experience at the end of the process to social media. 
+* Success Criteria: User is able to locate the share feature.
+* Time Allotment: 1 minute
+		
+### 4. Ask the user to place the timer on the appropriate pan that requires a certain amount of time boiling/cooking. 
+* Success Criteria: User is able to drag the timer onto the pan and notice it counting down to completion whilst performing other steps. 
+* Time Allotment: 30 seconds
+
+### 5. Task Description: Ask the user to edit an existing recipe.
+* Success Criteria: User is able to navigate to the recipe section and edit one or more of the steps in a recipe.
+* Time Allotment: 1 minute
+
+### 6. Task Description: Ask the user to screenshot some interesting photos. 
+* Success Criteria: User is able to navigate to the shared album page and view some of the photos. 
+* Time Allotment: 1 minute
+
+### 7. Task Description: Ask the user to navigate to the shared album page. 
+* Success Criteria: User is able to navigate to the shared album page and view some of the photos. 
+* Time Allotment: 1 minute
+
+
+## Data Collection
+### Metrics
+* Completion Rates: Did the tester complete the tasks successfully?
+* Time on Task: How long did it take to complete each task?
+* Error Rate: Number of errors or difficulties faced by the user.
+* User Feedback: Qualitative insights such as users’ thoughts, feelings, and frustrations.
+* Observation Notes: Note any frustrations that occur with our prototype and/or any mistakes made in the cooking process. 
+
+### Data Collected
+* Completion Rates: The tester successfully completed all the tasks.
+* Time on Task: The tester was able to completed all the tasks in the allocated time slot. 
+* Error Rate: The tester was not able to accurately tick the checkbox on the recipe menu every time due to the inherent difficulties of interactions of AR applications.
+
+
+## Analysis and Evaluation
