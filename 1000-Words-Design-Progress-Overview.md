@@ -7,11 +7,12 @@
 | --------------- | --------------- | --------------- | --------------- |
 |<img width="300px" alt="brochure page1" src="https://github.com/motaA0309/Vitality-Ventures/blob/main/assets/pictures/Promotional%20Material-brochure1.png"> | <img width="300px" alt="brochure page2" src="https://github.com/motaA0309/Vitality-Ventures/blob/main/assets/pictures/Promotional%20Material-brochure2.png">  | <img width="300px" alt="brochure page3" src="https://github.com/motaA0309/Vitality-Ventures/blob/main/assets/pictures/Promotional%20Material-brochure3.png">  | <img width="300px" alt="brochure page4" src="https://github.com/motaA0309/Vitality-Ventures/blob/main/assets/pictures/Promotional%20Material-brochure4.png">  |
 
-https://www.youtube.com/watch?v=32Fq1ZC1RHk
+
 > <img width="800px" alt="kickstart video-Team28 DECO3500" src="https://github.com/motaA0309/Vitality-Ventures/blob/main/assets/pictures/kickstart%20video%20clip.png">
+_**Youtube Link: **_https://www.youtube.com/watch?v=32Fq1ZC1RHk <br>
 _**This Youtube link is for our kickstart video as one format of promotional Materials**_
 
-https://kitchenconnect3.godaddysites.com/
+https://kitchenconnect3.godaddysites.com/ <br>
 _**Promotional website**_
 
 ## Prototype
