@@ -9,7 +9,7 @@
 
 
 > <img width="800px" alt="kickstart video-Team28 DECO3500" src="https://github.com/motaA0309/Vitality-Ventures/blob/main/assets/pictures/kickstart%20video%20clip.png">
-_**Youtube Link: **_ https://www.youtube.com/watch?v=32Fq1ZC1RHk <br>
+_**Youtube Link:**_ https://www.youtube.com/watch?v=32Fq1ZC1RHk <br>
 _**This Youtube link is for our kickstart video as one format of promotional Materials**_
 
 > <img width="800px" alt="kickstart video-Team28 DECO3500" src="https://github.com/motaA0309/Vitality-Ventures/blob/main/assets/pictures/promotional%20website.jpg">
@@ -45,12 +45,26 @@ The Design Solution enables a primary user (a young individual living in a new l
 
 ## Process
 
-AR-based 3D courseware can solve the problems of time and space and one-sided presentation, and has advantages in terms of course presentation and learning interaction.
-> <img width="800px" alt="compare2" src="https://github.com/motaA0309/Vitality-Ventures/blob/main/assets/pictures/stage1_storybard.jpg">
-> <img width="800px" alt="compare2" src="https://github.com/motaA0309/Vitality-Ventures/blob/main/assets/pictures/Low-fidelity_prototype_1.jpg">
+Initially, our team explored various domains through discussions based on personal life experiences, design implications, and academic resources, identifying health and diet as key focus areas. We agreed that common challenges in this space presented potential for design solutions, leading us to select Health & Diet as our problem domain.
+We delved deeper into existing design solutions and, through brainstorming and mind mapping, refined several concepts:
+1. An application with animated ingredients that offers step-by-step, interactive recipes with social features like photo sharing.
+2. A social cooking app that groups users to cook together by assigning ingredients and promoting interaction.
+3. A gamified cooking app where users complete tasks, earn points, and collaborate or compete with friends.
+4. A recipe recommendation app tailored to social interactions, preferences, and local ingredients, supporting collaborative meal prep.
+After merging and restructuring these ideas, we formed our initial design concept in Stage 1: an app that provides an interactive cooking experience, allowing users to follow custom or preset recipes while cooking together through live video feeds. Features include role-playing as ingredients, peer teaching, celebratory animations, and photo sharing post-recipe. The app aims to foster social connections by matching users with similar cooking interests and creating engaging, humorous cooking session recaps.
+We created low-fidelity prototypes and storyboards, conducting user tests and interviews with five users to gather feedback
+> <img width="800px" alt="storyboard-stage1" src="https://github.com/motaA0309/Vitality-Ventures/blob/main/assets/pictures/stage1_storybard.jpg">
+_**Storyboard-stage1**_
+> <img width="800px" alt="low-fidelity prototype-stage1" src="https://github.com/motaA0309/Vitality-Ventures/blob/main/assets/pictures/Low-fidelity_prototype_1.jpg">
+_**Low-fidelity Prototype in Stage1**_
 
-> <img width="800px" alt="compare2" src="https://github.com/motaA0309/Vitality-Ventures/blob/main/assets/pictures/Low-fidelity_AR_prototype.jpg">
+During week 8’s stand-up session, we received feedback suggesting we narrow the focus, either on a socially-driven or instructional experience, while enhancing interactions beyond audio-visual communication.
+To refine the concept, we proposed ideas like AR glasses for real-time cooking instructions, multi-camera setups for immersive views, and physical sensors to monitor cooking metrics, offering real-time feedback.
+Ultimately, we selected the use of AR technology to sync the primary user’s view with a secondary user for better communication without needing to hold a phone. User feedback indicated time zone differences made simultaneous cooking difficult, so we adapted the design: one user wears AR glasses to cook, while the secondary user interacts and guides them through a mobile app.
+Based on this Stage 2 concept, we created an AR-featured prototype combined with a mobile app and simulated the cooking process with four rounds of user testing. 
 
+> <img width="800px" alt="Low-fidelity AR prototype-stage2" src="https://github.com/motaA0309/Vitality-Ventures/blob/main/assets/pictures/Low-fidelity_AR_prototype.jpg">
+_**Low-fidelity AR Prototype in Stage2**_
 
 ## Work Distribution Chart
 
