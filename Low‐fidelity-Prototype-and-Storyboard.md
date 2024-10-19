@@ -53,21 +53,21 @@ In the user testing of the low-fidelity prototype, we invited only one user to u
 In this user testing of the low-fidelity prototype, we adopted role-playing, observation, and interviews to conduct the testing, and combined them with a testing protocol (Chong, 2024) to ensure that the user testing was standardised and efficient. Below is a brief overview of the testing protocol and a summary of the user testing process and user feedback.
 
 ### Brief description of the user test protocol
--**Objective**: to evaluate the usability and effectiveness of a paper-based low-fidelity prototype and to observe, interview and analyse aspects of user interaction.
+- **Objective**: to evaluate the usability and effectiveness of a paper-based low-fidelity prototype and to observe, interview and analyse aspects of user interaction.
 
--**Target users (participants)**: international students, especially those who do not enjoy cooking or miss spending time with their families.
+- **Target users (participants)**: international students, especially those who do not enjoy cooking or miss spending time with their families.
 
--**Test environment**: Real kitchen environment.
+- **Test environment**: Real kitchen environment.
 
--**Equipment**: paper-based low-fidelity prototype and mobile phone for recording.
+- **Equipment**: paper-based low-fidelity prototype and mobile phone for recording.
 
--**Role Assignment**: Paper-based low-fidelity prototype with AR part used by the participant and mobile phone app used by the group members to play the role of a remote friend, providing voice feedback and AR prompts.
+- **Role Assignment**: Paper-based low-fidelity prototype with AR part used by the participant and mobile phone app used by the group members to play the role of a remote friend, providing voice feedback and AR prompts.
 
--**Task**: test that users are able to understand and correctly complete the interaction flow and share the finished product on social media.
+- **Task**: test that users are able to understand and correctly complete the interaction flow and share the finished product on social media.
 
--**Success Criteria**: Users were able to successfully complete the steps, understand the interaction functionality, and share it on social media.
+- **Success Criteria**: Users were able to successfully complete the steps, understand the interaction functionality, and share it on social media.
 
--**Data collection**: completion rates, time spent on tasks, error rates, user feedback and observation logs.
+- **Data collection**: completion rates, time spent on tasks, error rates, user feedback and observation logs.
 
 #### Testing Process:
 1. Participants are explained the project concepts and introduced to the testing process.
@@ -100,18 +100,18 @@ User Testing/Post Prototype Observation Protocol. (2024). *User Testing/Post Pro
 Fig 6 Low Low-Fidelity User Testing
 
 While conducting user testing, the following points were found based on observations:
--**Forgetting to tick the step checkbox**: Users often forget to tick the step checkbox when completing a step and instead go straight to the next step.
+- **Forgetting to tick the step checkbox**: Users often forget to tick the step checkbox when completing a step and instead go straight to the next step.
 
--**Variety of AR interactions**: users felt that using only voice and instruction tools would by a feeling of lack of engagement.
+- **Variety of AR interactions**: users felt that using only voice and instruction tools would by a feeling of lack of engagement.
 
--**Multi-tasking UX**: users felt that detailed step-by-step instructions helped to reduce cooking errors. However, in some emergency situations, it can easily cause anxiety.
+- **Multi-tasking UX**: users felt that detailed step-by-step instructions helped to reduce cooking errors. However, in some emergency situations, it can easily cause anxiety.
 
--**Step-by-step information refinement**: Some key ingredients are missing in the steps.
+- **Step-by-step information refinement**: Some key ingredients are missing in the steps.
 
--**Sharing**: Users would like to add recording and sharing features, such as taking photos or videos.
+- **Sharing**: Users would like to add recording and sharing features, such as taking photos or videos.
 
--**Improvement direction**:
--**Simplify the step display**: adjust the complexity of the steps according to the difficulty of the recipe to reduce complications.
+- **Improvement direction**:
+- **Simplify the step display**: adjust the complexity of the steps according to the difficulty of the recipe to reduce complications.
 
 - **Enhance AR interaction**: add more interactive functions to improve the user's interactive experience.
 
