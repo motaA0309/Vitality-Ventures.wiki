@@ -1,5 +1,19 @@
 # Design Progress Overview
 ## Conference poster & Promotional Material
+> <img width="800px" alt="Conference poster-Team28 DECO3500" src="https://github.com/motaA0309/Vitality-Ventures/blob/main/assets/pictures/DECO3500%20A2%20Poster%20(1).png">
+**_Conference poster_**
+
+| **brochure page1** | **brochure page2**| **brochure page3** | **brochure page4**
+| --------------- | --------------- | --------------- | --------------- |
+|<img width="300px" alt="brochure page1" src="https://github.com/motaA0309/Vitality-Ventures/blob/main/assets/pictures/Promotional%20Material-brochure1.png"> | <img width="300px" alt="brochure page2" src="https://github.com/motaA0309/Vitality-Ventures/blob/main/assets/pictures/Promotional%20Material-brochure2.png">  | <img width="300px" alt="brochure page3" src="https://github.com/motaA0309/Vitality-Ventures/blob/main/assets/pictures/Promotional%20Material-brochure3.png">  | <img width="300px" alt="brochure page4" src="https://github.com/motaA0309/Vitality-Ventures/blob/main/assets/pictures/Promotional%20Material-brochure4.png">  |
+
+https://www.youtube.com/watch?v=32Fq1ZC1RHk
+> <img width="800px" alt="kickstart video-Team28 DECO3500" src="https://github.com/motaA0309/Vitality-Ventures/blob/main/assets/pictures/kickstart%20video%20clip.png">
+_**This Youtube link is for our kickstart video as one format of promotional Materials**_
+
+https://kitchenconnect3.godaddysites.com/
+_**Promotional website**_
+
 ## Prototype
 ## Summary
 ### What is the problem/opportunity space
