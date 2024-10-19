@@ -53,13 +53,25 @@ In this user testing of the low-fidelity prototype, we adopted role-playing, obs
 
 ### Brief description of the user test protocol
 -**Objective**: to evaluate the usability and effectiveness of a paper-based low-fidelity prototype and to observe, interview and analyse aspects of user interaction.
+
 -**Target users (participants)**: international students, especially those who do not enjoy cooking or miss spending time with their families.
--**Test environment**: Real kitchen environment
--**Equipment**: paper-based low-fidelity prototype and mobile phone for recording
+
+-**Test environment**: Real kitchen environment.
+
+-**Equipment**: paper-based low-fidelity prototype and mobile phone for recording.
+
 -**Role Assignment**: Paper-based low-fidelity prototype with AR part used by the participant and mobile phone app used by the group members to play the role of a remote friend, providing voice feedback and AR prompts.
+
 -**Task**: test that users are able to understand and correctly complete the interaction flow and share the finished product on social media.
+
 -**Success Criteria**: Users were able to successfully complete the steps, understand the interaction functionality, and share it on social media.
--**Data collection**: completion rates, time spent on tasks, error rates, user feedback and observation logs
+
+-**Data collection**: completion rates, time spent on tasks, error rates, user feedback and observation logs.
+
+#### Testing Process:
+Participants are explained the project concepts and introduced to the testing process.
+Participants simulated the operational interaction process using a paper prototype and observed from the sidelines.
+Upon completion of testing, interviews were conducted with participants to collect user feedback.
 
 ## User Feedback
 
