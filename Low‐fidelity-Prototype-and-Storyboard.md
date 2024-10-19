@@ -113,9 +113,9 @@ While conducting user testing, the following points were found based on observat
 -**Improvement direction**:
 -**Simplify the step display**: adjust the complexity of the steps according to the difficulty of the recipe to reduce complications.
 
--**Enhance AR interaction**: add more interactive functions to improve the user's interactive experience.
+- **Enhance AR interaction**: add more interactive functions to improve the user's interactive experience.
 
--**Social sharing**: add photo and video and sharing function, so that users can share the finished cooking products to social media.
+- **Social sharing**: add photo and video and sharing function, so that users can share the finished cooking products to social media.
 
 **Future Test Plans**:
 Incorporating user feedback from the low-fidelity prototype, we will continue to improve the iteration. In the subsequent user tests, we will focus on testing the interactive functions of the project to ensure that users can get effective and timely interaction while cooking. And by analysing user feedback, we will optimise the remote interaction and collaboration experience, enhance the effectiveness of dynamic prompts, and improve the user experience.
