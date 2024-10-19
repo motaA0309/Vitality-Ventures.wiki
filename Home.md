@@ -23,7 +23,9 @@ The key features of this collaborative AR cooking experience include real-time r
 
 ## Initial Design Concept Based on Real-time Video and Audio Feeds:
 
-Custom Menu or Pre-set Recipe: Users can either define a custom menu or choose from pre-set recipes. The app will guide them through each step of the cooking process.
+**Custom Menu or Pre-set Recipe:** Users can either define a custom menu or choose from pre-set recipes. The app will guide them through each step of the cooking process, and connect to users' friends or family to let them cook together though video feeds
+
+**Role-Playing as Ingredients:** Each user can choose an ingredient to represent by using funny camera fliter, which ties into the chosen recipe. For instance, if the recipe calls for tomatoes or cabbage, the app assigns each participant as that ingredient. This adds a playful, creative element to the cooking process.
 Step-by-Step Guidance: The app presents each step of the recipe in sequence via pop-up windows, making it easy to follow along.
 
 ### Interactive Cooking Processes:
@@ -32,7 +34,7 @@ Step-by-Step Guidance: The app presents each step of the recipe in sequence via 
 **Process C:** Photo and Reflection Session: After the recipe is completed, users are prompted to take a “photo session” to capture their final dish. They can add thoughts or reflections, which will be automatically shared with others as part of a shared album. This promotes a sense of achievement and happy memories. <br>
 
 ## Potential future features
-* **Role-Playing as Ingredients:** Each user can choose an ingredient to represent, which ties into the chosen recipe. For instance, if the recipe calls for tomatoes or cabbage, the app assigns each participant as that ingredient. This adds a playful, creative element to the cooking process.
+
 * **Recipe Match for New Social Connections:** The app features a recipe-matching session that pairs users with others based on similar cooking preferences or goals, helping them make new social connections while cooking.
 * **Automatic Video Generation:** The app creates short, humorous videos from the shared photos, allowing users to relive the experience. These videos keep users engaged and provide a fun way to stay in a positive mindset.
 
