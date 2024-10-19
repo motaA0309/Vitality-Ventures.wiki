@@ -16,7 +16,7 @@ _**This Youtube link is for our kickstart video as one format of promotional Mat
 _**Promotional Website Link:**_ https://kitchenconnect3.godaddysites.com/ <br>
 
 
-> <img width="800px" alt="kickstart video-Team28 DECO3500" src="https://github.com/motaA0309/Vitality-Ventures/blob/main/assets/pictures/promotional%20website.jpg">
+> <img width="800px" alt="kickstart video-Team28 DECO3500" src="">
 _**Promotional Instagram Profile:**_ https://www.instagram.com/kitchenconnect2024/?igsh=OWQ3NWI1OWE2MHB0&utm_source=qr <br>
 
 ## Prototype
