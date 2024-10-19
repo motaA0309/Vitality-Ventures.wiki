@@ -13,7 +13,7 @@
 ### Evaluations/User Testings
  * [Final Prototype Evaluation](https://github.com/motaA0309/Vitality-Ventures/wiki/Usability-Testing-and-Evaluation) 
  * [Low-fidelity AR prototype User Testing](https://github.com/motaA0309/Vitality-Ventures/wiki/Low%E2%80%90fidelity-AR-Prototype-Stage2) 
- * [Low-fidelity prototype Stage1 User Testing](https://github.com/motaA0309/Vitality-Ventures/wiki/Low%E2%80%90fidelity-AR-Prototype-Stage2) 
+ * [Low-fidelity prototype Stage1 User Testing](https://github.com/motaA0309/Vitality-Ventures/wiki/Low%E2%80%90fidelity-Prototype-Stage1-User-Testing) 
 
 ### Project Implementation
 * [Low-fidelity Prototype & Storyboard](https://github.com/motaA0309/Vitality-Ventures/wiki/Low%E2%80%90fidelity-Prototype-and-Storyboard) 
