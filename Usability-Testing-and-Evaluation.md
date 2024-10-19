@@ -59,38 +59,37 @@ A member of our testing team will role play as a close family member or friend w
 ### Data Collected
 * Completion Rates: The tester successfully completed all the tasks.
 * Time on Task: The tester was able to completed all the tasks in the allocated time slot. 
-* Error Rate: The tester was not able to accurately tick the checkbox on the recipe menu every time due to the inherent difficulties of interactions of AR applications. The tester also accidently pressed on the clock button and started the timer by mistake.
+* Error Rate: The tester was not able to accurately tick the checkbox on the recipe step list every time due to the inherent difficulties of interactions of AR applications. The tester also accidently pressed on the clock button and started the timer by mistake.
 * Observation Notes: The tester was able to use the application to assist cooking with out too many problems. Although the tester made mistakes on the AR application a few times, he was able to correct most of the mistakes and continue the tasks without any difficulties. The only problem was that the tester could not stop the timer and reset it after the timer started.
 
-## Post-Test Interview
-### Questions/Answers: 
-#### 1. Did you feel that the prototype enhanced your cooking experience from when you would normally cook by yourself?
+## Post-Test Interview Questions/Answers
+### 1. Did you feel that the prototype enhanced your cooking experience from when you would normally cook by yourself?
 
 Yes, the prototype made the process more engaging and collaborative, giving me real-time feedback and guidance. It felt less isolating compared to cooking alone.
-#### 2. How safe/stressful did you feel balancing the multi-tasking between the cooking itself and using our prototype?
+### 2. How safe/stressful did you feel balancing the multi-tasking between the cooking itself and using our prototype?
 
 The multitasking was manageable, but the AR interface sometimes added mild stress when switching between steps. However, the clear instructions helped reduce overall confusion.
 
-#### 3. Are there any recommendations you have for our prototype to make it more engaging and contextual?
+### 3. Are there any recommendations you have for our prototype to make it more engaging and contextual?
 
-More personalized guidance could enhance the experience, such as adaptive prompts based on user actions or mistakes. Adding background music or visual themes based on cultural recipes could make it more engaging.
+More personalized guidance could enhance the experience, such as adaptive prompts based on user actions or mistakes. Adding background music or visual themes based on cultural recipes could make it more engaging. It is also better to include a button to stop and reset the timer after the timer started.
 
-#### 4. Did you feel that the AR experience allowed for higher levels of interaction between users?
+### 4. Did you feel that the AR experience allowed for higher levels of interaction between users?
 
 Definitely. The AR features made communication clearer and more collaborative. Highlighting ingredients and using visual cues really helped in guiding the cooking process.
 
-#### 5. How connected/social were you able to feel having a partner to accompany the cooking process? 
+### 5. How connected/social were you able to feel having a partner to accompany the cooking process? 
 
-I felt much more connected than cooking alone. The interactive nature of the app allowed me to engage in meaningful collaboration, replicating the feeling of cooking together in person.
+I felt much more connected than cooking alone. The interactive nature of the app allowed me to engage in meaningful collaboration and replicate the feeling of cooking together in person.
 
-#### 6. Do you feel the AR experience provides a more realistic than otherwise possible contextual feeling and control for the partner? 
+### 6. Do you feel the AR experience provides a more realistic than otherwise possible contextual feeling and control for the partner? 
 
 Yes, the AR experience felt immersive, and the partner's ability to guide me with visual aids enhanced the realism. It was as if they were in the kitchen with me, offering hands-on help.
 
-#### 7. Do you find the floating recipe step list and timer feature useful?
+### 7. Do you find the floating recipe step list and timer feature useful?
 
 Yes, the floating step list and timer were very helpful, especially in keeping track of my progress and multitasking without having to switch screens or lose focus on the cooking process.
 
 
 ## Analysis and Evaluation
-
+From the observation and interview during the usability testing, we can conclude that the prototype application is functional and user-friendly overall, but there are still some AR interaction issues that need to be resolved. The tester found the prototype collaborative and helpful, but suggested adding a button to reset the timer. We will need to add a button to stop and reset the timer in the future. The tester was not able to accurately select the checkboxes on the recipe step list and clicked on the clock button by mistake a few times, indicating there the need for a more accurate interaction method. However, this is mostly limited by the AR device itself, and there is not too much we can do to improve it. Despite this, the tester was able to completed all the task within the time limited, indicating that the system in generally functional.
