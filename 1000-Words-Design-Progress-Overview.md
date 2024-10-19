@@ -66,6 +66,10 @@ Based on this Stage 2 concept, we created an AR-featured prototype combined with
 > <img width="800px" alt="Low-fidelity AR prototype-stage2" src="https://github.com/motaA0309/Vitality-Ventures/blob/main/assets/pictures/Low-fidelity_AR_prototype.jpg">
 _**Low-fidelity AR Prototype in Stage2**_
 
+The feedback gathered from the user testing with low-fidelity AR Prototype led us to add features like ingredient lists and cooking timers, beyond just step-by-step instructions and animated avatars.
+Before the final trade show, we conducted further testing using the prototype to cook tomato mushroom pasta, gathering additional insights for future design improvements.
+
+
 ## Work Distribution Chart
 
 ## Future Design 
