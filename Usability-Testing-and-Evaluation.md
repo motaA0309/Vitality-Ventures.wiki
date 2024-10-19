@@ -1,6 +1,6 @@
 # Usability Testing
 ## Introduction
-To evaluate the usability and effectiveness of our prototype, we invite a student to test our prototype and give some feedback. The tester will try all the features when cooking the tomato pasta. We will observe the testers reactions, ask for feedback, and identify areas that can still be improved and problems that need to be resolved.
+To evaluate the usability and effectiveness of our prototype, we invite a student to test our prototype and give some feedback. The tester will try all the features when cooking the tomato pasta. We will observe the testers reactions, ask for feedback, and identify areas that can still be improved and problems that need to be resolved. We will also ask some interview questions after the test.
 
 ### Usability Testing Goals
 * Gain intuition and data regarding interaction between users, cooking efficiency, user mood & food/kitchen safety
@@ -61,6 +61,36 @@ A member of our testing team will role play as a close family member or friend w
 * Time on Task: The tester was able to completed all the tasks in the allocated time slot. 
 * Error Rate: The tester was not able to accurately tick the checkbox on the recipe menu every time due to the inherent difficulties of interactions of AR applications. The tester also accidently pressed on the clock button and started the timer by mistake.
 * Observation Notes: The tester was able to use the application to assist cooking with out too many problems. Although the tester made mistakes on the AR application a few times, he was able to correct most of the mistakes and continue the tasks without any difficulties. The only problem was that the tester could not stop the timer and reset it after the timer started.
+
+## Post-Test Interview
+### Questions/Answers: 
+#### 1. Did you feel that the prototype enhanced your cooking experience from when you would normally cook by yourself?
+
+Yes, the prototype made the process more engaging and collaborative, giving me real-time feedback and guidance. It felt less isolating compared to cooking alone.
+#### 2. How safe/stressful did you feel balancing the multi-tasking between the cooking itself and using our prototype?
+
+The multitasking was manageable, but the AR interface sometimes added mild stress when switching between steps. However, the clear instructions helped reduce overall confusion.
+
+#### 3. Are there any recommendations you have for our prototype to make it more engaging and contextual?
+
+More personalized guidance could enhance the experience, such as adaptive prompts based on user actions or mistakes. Adding background music or visual themes based on cultural recipes could make it more engaging.
+
+#### 4. Did you feel that the AR experience allowed for higher levels of interaction between users?
+
+Definitely. The AR features made communication clearer and more collaborative. Highlighting ingredients and using visual cues really helped in guiding the cooking process.
+
+#### 5. How connected/social were you able to feel having a partner to accompany the cooking process? 
+
+I felt much more connected than cooking alone. The interactive nature of the app allowed me to engage in meaningful collaboration, replicating the feeling of cooking together in person.
+
+#### 6. Do you feel the AR experience provides a more realistic than otherwise possible contextual feeling and control for the partner? 
+
+Yes, the AR experience felt immersive, and the partner's ability to guide me with visual aids enhanced the realism. It was as if they were in the kitchen with me, offering hands-on help.
+
+#### 7. Do you find the floating recipe step list and timer feature useful?
+
+Yes, the floating step list and timer were very helpful, especially in keeping track of my progress and multitasking without having to switch screens or lose focus on the cooking process.
+
 
 ## Analysis and Evaluation
 
