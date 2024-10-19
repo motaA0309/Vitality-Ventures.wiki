@@ -95,7 +95,8 @@ A user testing protocol was used to conduct user testing of the paper version of
 User Testing/Post Prototype Observation Protocol. (2024). *User Testing/Post Prototype Observation Protocol*. Google Docs. https://docs.google.com/document/d/1Kaq2yKMeSAW-Jhp5H_8aPe0ZmBqKLsTQHgfcfouZeR0/edit?tab=t.0#heading=h.8pnp5oeia8x0
 
 ## User Feedback
-![IMG20240928141711](https://github.com/user-attachments/assets/abf1b14f-9399-4742-8aa5-8316f3fb4737)
+
+![IMG20240928141711](https://github.com/user-attachments/assets/d7c13a85-31bb-48e6-b03e-3f824b04e615)
 Fig 6 Low Low-Fidelity User Testing
 
 While conducting user testing, the following points were found based on observations:
