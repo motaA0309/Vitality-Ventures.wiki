@@ -47,6 +47,19 @@ In prototype testing, we plan to validate the functionality and user experience 
 The testing will focus on observing user behaviour and difficulties encountered in completing the tasks, collecting user usage, operating time and feedback suggestions. We will refine users' opinions through qualitative analysis to provide a basis for subsequent design iterations. This test will help us to identify deficiencies in the design and provide guidance for the development of subsequent high-fidelity prototypes.
 
 ## User Test
+In the user testing of the low-fidelity prototype, we invited only one user to user test the low-fidelity prototype because it is difficult to user test a low-fidelity AR prototype using a paper version.
+
+In this user testing of the low-fidelity prototype, we adopted role-playing, observation, and interviews to conduct the testing, and combined them with a testing protocol (Chong, 2024) to ensure that the user testing was standardised and efficient. Below is a brief overview of the testing protocol and a summary of the user testing process and user feedback.
+
+### Brief description of the user test protocol
+-**Objective**: to evaluate the usability and effectiveness of a paper-based low-fidelity prototype and to observe, interview and analyse aspects of user interaction.
+-**Target users (participants)**: international students, especially those who do not enjoy cooking or miss spending time with their families.
+-**Test environment**: Real kitchen environment
+-**Equipment**: paper-based low-fidelity prototype and mobile phone for recording
+-**Role Assignment**: Paper-based low-fidelity prototype with AR part used by the participant and mobile phone app used by the group members to play the role of a remote friend, providing voice feedback and AR prompts.
+-**Task**: test that users are able to understand and correctly complete the interaction flow and share the finished product on social media.
+-**Success Criteria**: Users were able to successfully complete the steps, understand the interaction functionality, and share it on social media.
+-**Data collection**: completion rates, time spent on tasks, error rates, user feedback and observation logs
 
 ## User Feedback
 
