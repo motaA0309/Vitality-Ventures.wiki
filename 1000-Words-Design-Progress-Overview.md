@@ -18,16 +18,16 @@ _**Promotional Website Link:**_ https://kitchenconnect3.godaddysites.com/ <br>
 
 ## Prototype
 AR Prototype Features
-| **Wireframe** | **Draft (version1)**| **Draft (version2)** |
+| **Checkable Recipe Steps** | **Ingredients List**| **Cooking Timer** |
 | --------------- | --------------- | --------------- |
-|<img width="300px" alt="wireframe" src="https://user-images.githubusercontent.com/88132643/185782435-5a5a5af3-9037-4bbd-9dfd-81500420b16d.png"> | <img width="300px" alt="Main_Draft1" src="https://user-images.githubusercontent.com/88132643/185783031-cb0599b4-8f0a-463e-b0fc-01594696e813.png">  | <img width="300px" alt="Main_Draft2" src="https://user-images.githubusercontent.com/88132643/185783107-ce2d750f-5646-4001-8230-9f4399e81ab4.png">  |
-| Based on the survey results, a basic menu layout wireframe was created to help with the following design refinements. Our original idea was to add multiple eviction cards to the main menu for players to choose from, with a small set of information about NPCs. |Based on this line framework, our team tried to design the appearance and the colour scheme for the first version of this menu. The original idea was that the borders could be slightly irregular to cater to the puzzle game's art style and create a retro style. And adopt the predominant colours of blue and grey to suit the Atlantis theme. | However, after finishing the first version, we found that the completely irregular shape of the main menu looks a little weird after adding other elements (maybe the pictures are too cluttered). Therefore, the group also tried the regular style, but it seemed less aesthetic, and the effect was not as expected. |
+|<img width="300px" alt="Checkable Recipe Steps" src="https://github.com/motaA0309/Vitality-Ventures/blob/main/assets/pictures/steps.png"> | <img width="300px" alt="Ingredients List" src="https://github.com/motaA0309/Vitality-Ventures/blob/main/assets/pictures/ingredients%20list.png">  | <img width="300px" alt="Cooking Timer" src="https://github.com/motaA0309/Vitality-Ventures/blob/main/assets/pictures/timer.png">  |
+| Animated Ingredients Avatars | Highlight Finger | Take Photos and videos to Share |
+|<img width="300px" alt="Animated Ingredients Avatars" src="https://github.com/motaA0309/Vitality-Ventures/blob/main/assets/pictures/Avatar.png"> | <img width="300px" alt="Highlight Finger" src="https://github.com/motaA0309/Vitality-Ventures/blob/main/assets/pictures/highlight%20finger.png">  | <img width="300px" alt="Take Photos and videos to Share" src="https://github.com/motaA0309/Vitality-Ventures/blob/main/assets/pictures/photo%20share.png">  |
 
 WebApp Prototype Features
-| **Wireframe** | **Draft (version1)**| **Draft (version2)** |
+| **Live Streaming** | **Shared Album**| **Customized Recipe book** |
 | --------------- | --------------- | --------------- |
 |<img width="300px" alt="wireframe" src="https://user-images.githubusercontent.com/88132643/185782435-5a5a5af3-9037-4bbd-9dfd-81500420b16d.png"> | <img width="300px" alt="Main_Draft1" src="https://user-images.githubusercontent.com/88132643/185783031-cb0599b4-8f0a-463e-b0fc-01594696e813.png">  | <img width="300px" alt="Main_Draft2" src="https://user-images.githubusercontent.com/88132643/185783107-ce2d750f-5646-4001-8230-9f4399e81ab4.png">  |
-| Based on the survey results, a basic menu layout wireframe was created to help with the following design refinements. Our original idea was to add multiple eviction cards to the main menu for players to choose from, with a small set of information about NPCs. |Based on this line framework, our team tried to design the appearance and the colour scheme for the first version of this menu. The original idea was that the borders could be slightly irregular to cater to the puzzle game's art style and create a retro style. And adopt the predominant colours of blue and grey to suit the Atlantis theme. | However, after finishing the first version, we found that the completely irregular shape of the main menu looks a little weird after adding other elements (maybe the pictures are too cluttered). Therefore, the group also tried the regular style, but it seemed less aesthetic, and the effect was not as expected. |
 
 ### Instructions for how to deploy and use this prototype
 1. 
