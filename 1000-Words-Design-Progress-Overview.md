@@ -16,7 +16,7 @@ _**This Youtube link is for our kickstart video as one format of promotional Mat
 _**Promotional Website Link:**_ https://kitchenconnect3.godaddysites.com/ <br>
 
 
-> <img width="800px" alt="kickstart video-Team28 DECO3500" src="">
+> <img width="800px" alt="kickstart video-Team28 DECO3500" src="https://github.com/motaA0309/Vitality-Ventures/blob/main/assets/pictures/IG%20account.png">
 _**Promotional Instagram Profile:**_ https://www.instagram.com/kitchenconnect2024/?igsh=OWQ3NWI1OWE2MHB0&utm_source=qr <br>
 
 ## Prototype
@@ -71,5 +71,6 @@ Before the final trade show, we conducted further testing using the prototype to
 
 
 ## Work Distribution Chart
+> <img width="800px" alt="Low-fidelity AR prototype-stage2" src="https://github.com/motaA0309/Vitality-Ventures/blob/main/assets/pictures/work%20distribution.png">
 
 ## Future Design 
