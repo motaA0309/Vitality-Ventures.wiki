@@ -93,3 +93,10 @@ Yes, the floating step list and timer were very helpful, especially in keeping t
 
 ## Analysis and Evaluation
 From the observation and interview during the usability testing, we can conclude that the prototype application is functional and user-friendly overall, but there are still some AR interaction issues that need to be resolved. The tester found the prototype collaborative and helpful, but suggested adding a button to reset the timer. We will need to add a button to stop and reset the timer in the future. The tester was not able to accurately select the checkboxes on the recipe step list and clicked on the clock button by mistake a few times, indicating there the need for a more accurate interaction method. However, this is mostly limited by the AR device itself, and there is not too much we can do to improve it. Despite this, the tester was able to completed all the task within the time limited, indicating that the system in generally functional.
+
+## Evidence of genuine user involvement
+
+![微信图片_20241019210657](https://github.com/user-attachments/assets/f3119e0c-b139-4e27-b660-a3d2f1d18a50)
+
+![8db3ec4d41cc0aa40ad907880035725](https://github.com/user-attachments/assets/0895e4d3-bed9-455f-b08e-4ebf8a6821c5)
+
