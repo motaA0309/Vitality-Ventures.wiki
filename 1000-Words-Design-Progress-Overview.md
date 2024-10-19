@@ -27,7 +27,7 @@ AR Prototype Features
 WebApp Prototype Features
 | **Live Streaming** | **Shared Album**| **Customized Recipe book** |
 | --------------- | --------------- | --------------- |
-|<img width="300px" alt="wireframe" src="https://user-images.githubusercontent.com/88132643/185782435-5a5a5af3-9037-4bbd-9dfd-81500420b16d.png"> | <img width="300px" alt="Main_Draft1" src="https://user-images.githubusercontent.com/88132643/185783031-cb0599b4-8f0a-463e-b0fc-01594696e813.png">  | <img width="300px" alt="Main_Draft2" src="https://user-images.githubusercontent.com/88132643/185783107-ce2d750f-5646-4001-8230-9f4399e81ab4.png">  |
+|<img width="300px" alt="Live Streaming Webpage" src="https://github.com/motaA0309/Vitality-Ventures/blob/main/assets/pictures/live%20streaming.png"> | <img width="300px" alt="shared album webpage" src="https://github.com/motaA0309/Vitality-Ventures/blob/main/assets/pictures/shared%20album.png">  | <img width="300px" alt="editable recipe book" src="https://github.com/motaA0309/Vitality-Ventures/blob/main/assets/pictures/recipe%20book.png">  |
 
 ### Instructions for how to deploy and use this prototype
 1. 
