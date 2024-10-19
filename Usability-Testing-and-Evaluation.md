@@ -59,7 +59,8 @@ A member of our testing team will role play as a close family member or friend w
 ### Data Collected
 * Completion Rates: The tester successfully completed all the tasks.
 * Time on Task: The tester was able to completed all the tasks in the allocated time slot. 
-* Error Rate: The tester was not able to accurately tick the checkbox on the recipe menu every time due to the inherent difficulties of interactions of AR applications.
-
+* Error Rate: The tester was not able to accurately tick the checkbox on the recipe menu every time due to the inherent difficulties of interactions of AR applications. The tester also accidently pressed on the clock button and started the timer by mistake.
+* Observation Notes: The tester was able to use the application to assist cooking with out too many problems. Although the tester made mistakes on the AR application a few times, he was able to correct most of the mistakes and continue the tasks without any difficulties. The only problem was that the tester could not stop the timer and reset it after the timer started.
 
 ## Analysis and Evaluation
+
