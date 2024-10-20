@@ -21,7 +21,7 @@ _**Promotional Instagram Profile:**_ https://www.instagram.com/kitchenconnect202
 
 ## Prototype
 > **Github Link for the prototype:https://github.com/motaA0309/Vitality-Ventures/tree/main** <br>
-<br>
+
 AR Prototype Features
 | **Checkable Recipe Steps** | **Ingredients List**| **Cooking Timer** |
 | --------------- | --------------- | --------------- |
