@@ -80,7 +80,7 @@ We created low-fidelity prototypes, storyboards, and user persona, conducting us
 
 _**Storyboard-stage1**_ <br>
 
-> <img width="600px" alt="storyboard-stage1" src="https://github.com/motaA0309/Vitality-Ventures">
+> <img width="600px" alt="storyboard-stage1" src="https://github.com/motaA0309/Vitality-Ventures/blob/main/assets/pictures/persona.png">
 _**User Persona**_ <br>
 
 > <img width="800px" alt="low-fidelity prototype-stage1" src="https://github.com/motaA0309/Vitality-Ventures/blob/main/assets/pictures/Low-fidelity_prototype_1.jpg">
