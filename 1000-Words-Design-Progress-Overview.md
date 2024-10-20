@@ -59,7 +59,7 @@ _**Instruction for KitchenConnect WebApp**_
 
 ## Summary
 ### What is the problem/opportunity space
-The close connection between food culture and family or friendship bonds has long been regarded as a key link in maintaining family harmony and fostering social interaction. Through cooking and eating together, family members pass down traditions, strengthen relationships, and deepen mutual understanding. Similarly, friends often cook for each other or share meals together. However, with globalization and urbanization, many young people no longer remain in their hometowns but start new lives elsewhere, distancing themselves from familiar cooking practices and environments. Given the importance of food as a social connector and basic daily necessity, it is essential to provide opportunities for personalized cooking guidance that also reinforces family and friendship bonds.
+The close connection between food culture and family or friendship bonds has long been regarded as a key link in maintaining family harmony and fostering social interaction. Through cooking and eating together, family members pass down traditions, strengthen relationships, and deepen mutual understanding (Huang et al., 2024). Similarly, friends often cook for each other or share meals together. However, with globalization and urbanization, many young people no longer remain in their hometowns but start new lives elsewhere, distancing themselves from familiar cooking practices and environments. Research (Morshed et al., 2022) shows that 62.39% of international students often eat alone, which is linked to anxiety and depression, highlighting the need to improve social cooking and healthy eating habits to support mental well-being. Given the importance of food as a social connector and basic daily necessity, it is essential to provide opportunities for personalized cooking guidance that also reinforces family and friendship bonds. 
 
 ### How to address it?
 The Design Solution enables a primary user (a young individual living in a new location) to learn new recipes while wearing an AR device, with remote observation, communication, and guidance provided by another user (typically family or friends). The AR device user receives a series of step-by-step instructional pop-ups, which appear sequentially in their field of view, demonstrating how to handle ingredients and use kitchen tools. The remote user can highlight areas on the screen and provide real-time verbal instructions, enhancing clarity. This collaborative interaction is facilitated by AR technology, creating an engaging cooking experience. Both users can take photos at any point during the cooking process, and at the end, they are prompted to share their experiences on social media. The primary user can also invite friends or family to customize and annotate the recipe, creating a unique, personalized version.
@@ -94,4 +94,10 @@ Before the final trade show, we conducted further testing using the prototype to
 ## Work Distribution Chart
 > <img width="800px" alt="Low-fidelity AR prototype-stage2" src="https://github.com/motaA0309/Vitality-Ventures/blob/main/assets/pictures/work%20distribution%20final.png">
 
-## Future Design 
+## Reference List
+Huang, Yuru, Liyi Xu, You Zhou, Qiongyan Chen, Zhiqing Wu, Li Feng, and Mingming Fan. “Toward Leveraging Augmented Reality (AR) for Enhancing Remote Intergenerational Communication in Cooking Scenarios.” In Proceedings of the Eleventh International Symposium of Chinese CHI, 491–96. CHCHI ’23. New York, NY, USA: Association for Computing Machinery, 2024. https://doi.org/10.1145/3629606.3629658.
+Morshed, Mehrab Bin, Samruddhi Shreeram Kulkarni, Koustuv Saha, Richard Li, Leah G. Roper, Lama Nachman, Hong Lu, et al. “Food, Mood, Context: Examining College Students’ Eating Context and Mental Well-Being.” ACM Trans. Comput. Healthcare 3, no. 4 (2022): 38:1-38:26. https://doi.org/10.1145/3533390.
+
+
+
+
