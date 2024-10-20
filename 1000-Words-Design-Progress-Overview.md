@@ -33,7 +33,7 @@ WebApp Prototype Features
 |<img width="300px" alt="Live Streaming Webpage" src="https://github.com/motaA0309/Vitality-Ventures/blob/main/assets/pictures/live%20streaming.png"> | <img width="300px" alt="shared album webpage" src="https://github.com/motaA0309/Vitality-Ventures/blob/main/assets/pictures/shared%20album.png">  | <img width="300px" alt="editable recipe book" src="https://github.com/motaA0309/Vitality-Ventures/blob/main/assets/pictures/recipe%20book.png">  |
 
 ### Instructions for how to deploy and use this prototype
-_**Instruction for KitchenConnect AR Features: **_
+_**Instruction for KitchenConnect AR Features:**_
 * Open the application 3500_2 (Tomato Egg Salad) or 3500_3 (Tomato Mushroom Pasta) in Hololens.
 * Follow the steps in the recipe on the right. Tick the checkbox of each step when it is done.
 * The ingredients are listed on the left. Users can put the ingredients prepared beneath it.
@@ -43,15 +43,17 @@ _**Instruction for KitchenConnect AR Features: **_
 * A congratulation message will pop up when all the steps are done.
 
 <br>
-* Instruction for KitchenConnect WebApp
+
+_**Instruction for KitchenConnect WebApp**_
+<br>
 * Open Microsoft hololens application and choose to the live stream option
 * Leave this open on the screen
 * Open OBS or an equivalent streaming device, and choose to stream to Youtube
 * On a diffrent computer -
 > Once the stream is active copy this part of the youtube URL following the part "v="
 > For this link https://www.youtube.com/watch?v=9P_xmUdbeus the ID would be "9P_xmUdbeus"
-> --- Find this part of the code in index HTML and replace the ID after "embed/" and before "?" with the ID attained in the previous step ---
-> <iframe src="[https://www.youtube.com/embed/[INSERT](https://www.youtube.com/embed/%5bINSERT) ID HERE]?autoplay=1&controls=0&modestbranding=1&showinfo=0" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+> --- Find this part of the code in index HTML and replace the ID after "embed/" and before "?" with the ID attained in the previous step --- <br>
+> <iframe src="[https://www.youtube.com/embed/[INSERT](https://www.youtube.com/embed/%5bINSERT) ID HERE]?autoplay=1&controls=0&modestbranding=1&showinfo=0" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe> <br>
 > Now when you open this webpage it will receive the stream feed from youtube of the hololens app.
 
 ## Summary
