@@ -4,19 +4,21 @@
 * Let the user and their partner display dishes they want to cook on their profile. Instructional screen (2/2 users vote to move on) (educational cos first person to finish can use his feed to show the others) 
 * Shared(optional) diary: Photos + diary reflection of their experience. Can create custom shared recipes between users.
 
-## Paper Prototype (stage 1)
+## Interface design
+
+### Paper Prototype (stage 1)
 ![3500 simple paper prototype](https://github.com/user-attachments/assets/7f81059d-9f4b-49eb-a143-6eb30808e54a)
 Fig 1 Low-fidelity prototype version 1 
 
-## Storyboard (stage 1)
+### Storyboard (stage 1)
 ![3500 storyboard](https://github.com/user-attachments/assets/66da988c-4fb4-4a7e-bd95-d6388bfd2147)
 Fig 2 Storyboard version 1
 
-# New Scenario and Storyboard
+### New Scenario and Storyboard
 
 According to the feedback we get and user testing, a new scenario and storyboard(fig 3) are generated.
 
-## New Scenario
+### New Scenario
 Lina is an international student who has just arrived in Berlin from China. She feels a bit lonely when she first arrives, especially when it comes to cooking, and she misses the flavours of home and her mother's guidance by her side.
 
 To alleviate this feeling of loneliness, Lina turned on our AR system and interacted virtually through AR glasses. Meanwhile, her mother in China uses a mobile app that allows her to see Lina's kitchen operation screen in real-time. Through the AR system, Lina's mother was able to see her daughter's chopping and stir-frying process.
@@ -27,20 +29,19 @@ In addition, the ingredients in the recipes are presented in the form of virtual
 
 This remote, real-time guidance not only helps Lina better master her cooking skills but also lets her feel her mother's care and support. Even thousands of miles away, Lina can still hear her mother's voice in the kitchen and feel the warmth of family companionship. This experience makes Lina feel more at ease in a foreign country, and cooking is no longer a lonely task.
 
-## New Storyboard(stage 2)
+### New Storyboard(stage 2)
 ![IMG_0551](https://github.com/user-attachments/assets/8b55d538-4b3b-461e-a7c9-27ddd40bc81c)
 Fig 3 New Storyboard(stage 2)
 
-## Paper Prototype (stage 2)
+### Paper Prototype (stage 2)
 
 Based on feedback from Stand-Up One, we realised that the app alone would not be enough to deliver the desired user experience, so we decided to introduce Augmented Reality (AR) technology to provide a more intuitive and immersive way of interacting. Providing real-time cooking instructions through AR glasses demonstrates the potential of Augmented Reality to enhance user interaction, which will also increase the interactivity and fun of our project.
 
 ![DECO 3500 prototype version 2](https://github.com/user-attachments/assets/ec11cbb1-b9e9-47ae-9f56-895e055d1f85)
 Fig 4 Low-fidelity prototype version 2
 
-## Interface design
 ![app prototype](https://github.com/user-attachments/assets/b3374363-2d90-4153-a4d9-e9c124a07fed)
-Fig 5 Low-fidelity prototyping for the app (Figma)
+Fig 5 Digital version of a low-fidelity prototype of the app (Figma)
 
 ## Plan for Testing/Evaluation 
 In prototype testing, we plan to validate the functionality and user experience of the prototype through user testing to ensure that it meets the needs of the target users and to identify potential issues. The tests will involve users who match the target profile and will be required to complete tasks including selecting recipes and synchronising cooking via the app. Each session is expected to last 30 minutes, and feedback will be gathered through paper-based low-fidelity prototypes and Figma display prototypes, along with interviews and observation notes.
