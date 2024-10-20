@@ -20,6 +20,8 @@ _**Promotional Website Link:**_ https://kitchenconnect3.godaddysites.com/ <br>
 _**Promotional Instagram Profile:**_ https://www.instagram.com/kitchenconnect2024/?igsh=OWQ3NWI1OWE2MHB0&utm_source=qr <br>
 
 ## Prototype
+> **Github Link for the prototype:https://github.com/motaA0309/Vitality-Ventures/tree/main** <br>
+<br>
 AR Prototype Features
 | **Checkable Recipe Steps** | **Ingredients List**| **Cooking Timer** |
 | --------------- | --------------- | --------------- |
