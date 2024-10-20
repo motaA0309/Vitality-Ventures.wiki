@@ -76,18 +76,22 @@ We delved deeper into existing design solutions and, through brainstorming and m
 After merging and restructuring these ideas, we formed our initial design concept in Stage 1: an app that provides an interactive cooking experience, allowing users to follow custom or preset recipes while cooking together through live video feeds. Features include role-playing as ingredients, peer teaching, celebratory animations, and photo sharing post-recipe. The app aims to foster social connections by matching users with similar cooking interests and creating engaging, humorous cooking session recaps.
 We created low-fidelity prototypes and storyboards, conducting user tests and interviews with five users to gather feedback
 > <img width="800px" alt="storyboard-stage1" src="https://github.com/motaA0309/Vitality-Ventures/blob/main/assets/pictures/stage1_storybard.jpg">
+
 _**Storyboard-stage1**_
+
 > <img width="800px" alt="low-fidelity prototype-stage1" src="https://github.com/motaA0309/Vitality-Ventures/blob/main/assets/pictures/Low-fidelity_prototype_1.jpg">
+
 _**Low-fidelity Prototype in Stage1**_
 
 During week 8’s stand-up session, we received feedback suggesting we narrow the focus, either on a socially-driven or instructional experience, while enhancing interactions beyond audio-visual communication. Besides, we also conducted user testing with the low-fidelity paper prototype in stage1 to get the corresponding improvement direction.
 <br>
-To refine the concept, we proposed ideas like AR glasses for real-time cooking instructions, multi-camera setups for immersive views, and physical sensors to monitor cooking metrics, offering real-time feedback.<br>
+To refine the concept, we proposed ideas like AR glasses for real-time cooking instructions, multi-camera setups for immersive views, and physical sensors to monitor cooking metrics, offering real-time feedback. <br>
 After further academic research and background investigation, we have gained an understanding of the advantages of AR technology and its range of applications and fields. Learning is inherently driven by curiosity, and AR holds great potential to enhance cooking tutorial. As people are increasingly familiar with AR, they are open to adopting it for learning purposes (Xu et al., 2023). AR addresses common challenges in remote cooking, such as multitasking with occupied hands, through voice or gaze interactions and real-time information projection (Huang et al., 2024). It also fosters immersive communication by enabling natural interactions during cooking sessions (Lee et al., 2023). <br>
 Ultimately, we selected the use of AR technology to sync the primary user’s view with a secondary user for better communication without needing to hold a phone. User feedback indicated time zone differences made simultaneous cooking difficult, so we adapted the design: one user wears AR glasses to cook, while the secondary user interacts and guides them through a mobile app.
 Based on this Stage 2 concept, we created an AR-featured prototype combined with a mobile app and simulated the cooking process with four rounds of user testing. 
 
 > <img width="800px" alt="Low-fidelity AR prototype-stage2" src="https://github.com/motaA0309/Vitality-Ventures/blob/main/assets/pictures/Low-fidelity_AR_prototype.jpg">
+
 _**Low-fidelity AR Prototype in Stage2**_
 
 The feedback gathered from the user testing with low-fidelity AR Prototype led us to add features like ingredient lists and cooking timers, beyond just step-by-step instructions and animated avatars.
