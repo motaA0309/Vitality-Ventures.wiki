@@ -71,7 +71,8 @@ We delved deeper into existing design solutions and, through brainstorming and m
 1. An application with animated ingredients that offers step-by-step, interactive recipes with social features like photo sharing.
 2. A social cooking app that groups users to cook together by assigning ingredients and promoting interaction.
 3. A gamified cooking app where users complete tasks, earn points, and collaborate or compete with friends.
-4. A recipe recommendation app tailored to social interactions, preferences, and local ingredients, supporting collaborative meal prep.
+4. A recipe recommendation app tailored to social interactions, preferences, and local ingredients, supporting collaborative meal prep.<br>
+<br>
 After merging and restructuring these ideas, we formed our initial design concept in Stage 1: an app that provides an interactive cooking experience, allowing users to follow custom or preset recipes while cooking together through live video feeds. Features include role-playing as ingredients, peer teaching, celebratory animations, and photo sharing post-recipe. The app aims to foster social connections by matching users with similar cooking interests and creating engaging, humorous cooking session recaps.
 We created low-fidelity prototypes and storyboards, conducting user tests and interviews with five users to gather feedback
 > <img width="800px" alt="storyboard-stage1" src="https://github.com/motaA0309/Vitality-Ventures/blob/main/assets/pictures/stage1_storybard.jpg">
@@ -79,8 +80,10 @@ _**Storyboard-stage1**_
 > <img width="800px" alt="low-fidelity prototype-stage1" src="https://github.com/motaA0309/Vitality-Ventures/blob/main/assets/pictures/Low-fidelity_prototype_1.jpg">
 _**Low-fidelity Prototype in Stage1**_
 
-During week 8’s stand-up session, we received feedback suggesting we narrow the focus, either on a socially-driven or instructional experience, while enhancing interactions beyond audio-visual communication.
-To refine the concept, we proposed ideas like AR glasses for real-time cooking instructions, multi-camera setups for immersive views, and physical sensors to monitor cooking metrics, offering real-time feedback.
+During week 8’s stand-up session, we received feedback suggesting we narrow the focus, either on a socially-driven or instructional experience, while enhancing interactions beyond audio-visual communication. Besides, we also conducted user testing with the low-fidelity paper prototype in stage1 to get the corresponding improvement direction.
+<br>
+To refine the concept, we proposed ideas like AR glasses for real-time cooking instructions, multi-camera setups for immersive views, and physical sensors to monitor cooking metrics, offering real-time feedback.<br>
+After further academic research and background investigation, we have gained an understanding of the advantages of AR technology and its range of applications and fields. Learning is inherently driven by curiosity, and AR holds great potential to enhance cooking tutorial. As people are increasingly familiar with AR, they are open to adopting it for learning purposes (Xu et al., 2023). AR addresses common challenges in remote cooking, such as multitasking with occupied hands, through voice or gaze interactions and real-time information projection (Huang et al., 2024). It also fosters immersive communication by enabling natural interactions during cooking sessions (Lee et al., 2023). <br>
 Ultimately, we selected the use of AR technology to sync the primary user’s view with a secondary user for better communication without needing to hold a phone. User feedback indicated time zone differences made simultaneous cooking difficult, so we adapted the design: one user wears AR glasses to cook, while the secondary user interacts and guides them through a mobile app.
 Based on this Stage 2 concept, we created an AR-featured prototype combined with a mobile app and simulated the cooking process with four rounds of user testing. 
 
@@ -95,8 +98,12 @@ Before the final trade show, we conducted further testing using the prototype to
 > <img width="800px" alt="Low-fidelity AR prototype-stage2" src="https://github.com/motaA0309/Vitality-Ventures/blob/main/assets/pictures/work%20distribution%20final.png">
 
 ## Reference List
-Huang, Yuru, Liyi Xu, You Zhou, Qiongyan Chen, Zhiqing Wu, Li Feng, and Mingming Fan. “Toward Leveraging Augmented Reality (AR) for Enhancing Remote Intergenerational Communication in Cooking Scenarios.” In Proceedings of the Eleventh International Symposium of Chinese CHI, 491–96. CHCHI ’23. New York, NY, USA: Association for Computing Machinery, 2024. https://doi.org/10.1145/3629606.3629658.
-Morshed, Mehrab Bin, Samruddhi Shreeram Kulkarni, Koustuv Saha, Richard Li, Leah G. Roper, Lama Nachman, Hong Lu, et al. “Food, Mood, Context: Examining College Students’ Eating Context and Mental Well-Being.” ACM Trans. Comput. Healthcare 3, no. 4 (2022): 38:1-38:26. https://doi.org/10.1145/3533390.
+* Chen, Jiefei. “Design and Application of AR-Based 3D Courseware for Elderly Education.” In Proceedings of the 15th International Conference on Education Technology and Computers, 127–34. ICETC ’23. New York, NY, USA: Association for Computing Machinery, 2024. https://doi.org/10.1145/3629296.3629316.
+* Huang, Yuru, Liyi Xu, You Zhou, Qiongyan Chen, Zhiqing Wu, Li Feng, and Mingming Fan. “Toward Leveraging Augmented Reality (AR) for Enhancing Remote Intergenerational Communication in Cooking Scenarios.” In Proceedings of the Eleventh International Symposium of Chinese CHI, 491–96. CHCHI ’23. New York, NY, USA: Association for Computing Machinery, 2024. https://doi.org/10.1145/3629606.3629658.
+* Lee, Kyungjun, Hong Li, Muhammad Rizky Wellyanto, Yu Jiang Tham, Andrés Monroy-Hernández, Fannie Liu, Brian A. Smith, and Rajan Vaish. “Exploring Immersive Interpersonal Communication via AR.” Proc. ACM Hum.-Comput. Interact. 7, no. CSCW1 (2023): 50:1-50:25. https://doi.org/10.1145/3579483.
+* Morshed, M. B., Kulkarni, S. S., Saha, K., Li, R., Roper, L. G., Nachman, L., Lu, H., Mirabella, L., Srivastava, S., de Barbaro, K., de Choudhury, M., Plötz, T., & Abowd, G. (2022). Food, Mood, Context: Examining College Students’ Eating Context and Mental Well-being. ACM Transactions on Computing for Healthcare, 3(4), 1–26. https://doi.org/10.1145/3533390
+* Xu, Ningning, Jiachen Liang, Kexiang Shuai, Yuwen Li, and Jiaqi Yan. “HeritageSite AR: An Exploration Game for Quality Education and Sustainable Cultural Heritage✱.” In Extended Abstracts of the 2023 CHI Conference on Human Factors in Computing Systems, 1–8. CHI EA ’23. New York, NY, USA: Association for Computing Machinery, 2023. https://doi.org/10.1145/3544549.3583837.
+
 
 
 
