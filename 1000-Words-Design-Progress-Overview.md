@@ -11,7 +11,6 @@
 
 > <img width="800px" alt="kickstart video-Team28 DECO3500" src="https://github.com/motaA0309/Vitality-Ventures/blob/main/assets/pictures/kickstart%20video%20clip.png">
 _**Kickstart videp Youtube Link:**_ https://www.youtube.com/watch?v=32Fq1ZC1RHk <br>
-_**This Youtube link is for our kickstart video as one format of promotional Materials**_
 
 > <img width="600px" alt="kickstart video-Team28 DECO3500" src="https://github.com/motaA0309/Vitality-Ventures/blob/main/assets/pictures/promotional%20website.jpg">
 _**Promotional Website Link:**_ https://kitchenconnect3.godaddysites.com/ <br>
