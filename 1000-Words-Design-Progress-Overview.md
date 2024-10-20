@@ -1,6 +1,6 @@
 # Design Progress Overview
 ## Conference poster & Promotional Material
-> <img width="600px" alt="Conference poster-Team28 DECO3500" src="https://github.com/motaA0309/Vitality-Ventures/blob/main/assets/pictures/DECO3500%20A2%20Poster%20(1).png">
+> <img width="500px" alt="Conference poster-Team28 DECO3500" src="https://github.com/motaA0309/Vitality-Ventures/blob/main/assets/pictures/DECO3500%20A2%20Poster%20(1).png">
 **_Conference poster_**
 
 | **brochure page1** | **brochure page2**| **brochure page3** | **brochure page4**
