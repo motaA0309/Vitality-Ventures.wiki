@@ -98,7 +98,7 @@ Based on this Stage 2 concept, we created a new storyboard with an AR-featured p
 
 _**Storyboard-stage2**_ <br>
 
-> <img width="800px" alt="Low-fidelity AR prototype-stage2" src="https://github.com/user-attachments/assets/8b55d538-4b3b-461e-a7c9-27ddd40bc81c">
+> <img width="800px" alt="Low-fidelity AR prototype-stage2" src="https://github.com/user-attachments/assets/ec11cbb1-b9e9-47ae-9f56-895e055d1f85">
 
 _**Low-fidelity AR Prototype in Stage2**_
 
