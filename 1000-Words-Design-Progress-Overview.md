@@ -94,7 +94,7 @@ After further academic research and background investigation, we have gained an 
 Ultimately, we selected the use of AR technology to sync the primary user’s view with a secondary user for better communication without needing to hold a phone. User feedback indicated time zone differences made simultaneous cooking difficult, so we adapted the design: one user wears AR glasses to cook, while the secondary user interacts and guides them through a mobile app.
 Based on this Stage 2 concept, we created a new storyboard with an AR-featured prototype combined with a mobile app and simulated the cooking process with four rounds of user testing. 
 
-> <img width="800px" alt="storyboard-stage2" src="https://github.com/user-attachments/assets/8b55d538-4b3b-461e-a7c9-27ddd40bc81c">
+> <img width="600px" alt="storyboard-stage2" src="https://github.com/user-attachments/assets/8b55d538-4b3b-461e-a7c9-27ddd40bc81c">
 
 _**Storyboard-stage2**_ <br>
 
