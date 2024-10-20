@@ -6,6 +6,7 @@
 | **brochure page1** | **brochure page2**| **brochure page3** | **brochure page4**
 | --------------- | --------------- | --------------- | --------------- |
 |<img width="300px" alt="brochure page1" src="https://github.com/motaA0309/Vitality-Ventures/blob/main/assets/pictures/Promotional%20Material-brochure1.png"> | <img width="300px" alt="brochure page2" src="https://github.com/motaA0309/Vitality-Ventures/blob/main/assets/pictures/Promotional%20Material-brochure2.png">  | <img width="300px" alt="brochure page3" src="https://github.com/motaA0309/Vitality-Ventures/blob/main/assets/pictures/Promotional%20Material-brochure3.png">  | <img width="300px" alt="brochure page4" src="https://github.com/motaA0309/Vitality-Ventures/blob/main/assets/pictures/Promotional%20Material-brochure4.png">  |
+
 **_Brochure as promotional material on the tradeshow session_**
 
 > <img width="800px" alt="kickstart video-Team28 DECO3500" src="https://github.com/motaA0309/Vitality-Ventures/blob/main/assets/pictures/kickstart%20video%20clip.png">
