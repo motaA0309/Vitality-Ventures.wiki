@@ -75,6 +75,7 @@ We delved deeper into existing design solutions and, through brainstorming and m
 <br>
 After merging and restructuring these ideas, we formed our initial design concept in Stage 1: an app that provides an interactive cooking experience, allowing users to follow custom or preset recipes while cooking together through live video feeds. Features include role-playing as ingredients, peer teaching, celebratory animations, and photo sharing post-recipe. The app aims to foster social connections by matching users with similar cooking interests and creating engaging, humorous cooking session recaps.
 We created low-fidelity prototypes, storyboards, and user persona, conducting user tests and interviews with five users to gather feedback. <br>
+
 > <img width="800px" alt="storyboard-stage1" src="https://github.com/motaA0309/Vitality-Ventures/blob/main/assets/pictures/stage1_storybard.jpg">
 
 _**Storyboard-stage1**_ <br>
@@ -93,11 +94,11 @@ After further academic research and background investigation, we have gained an 
 Ultimately, we selected the use of AR technology to sync the primary user’s view with a secondary user for better communication without needing to hold a phone. User feedback indicated time zone differences made simultaneous cooking difficult, so we adapted the design: one user wears AR glasses to cook, while the secondary user interacts and guides them through a mobile app.
 Based on this Stage 2 concept, we created a new storyboard with an AR-featured prototype combined with a mobile app and simulated the cooking process with four rounds of user testing. 
 
-> <img width="800px" alt="storyboard-stage1" src="https://github.com/user-attachments/assets/66da988c-4fb4-4a7e-bd95-d6388bfd2147">
+> <img width="800px" alt="storyboard-stage2" src="https://github.com/user-attachments/assets/8b55d538-4b3b-461e-a7c9-27ddd40bc81c">
 
 _**Storyboard-stage2**_ <br>
 
-> <img width="800px" alt="Low-fidelity AR prototype-stage2" src="https://github.com/motaA0309/Vitality-Ventures/blob/main/assets/pictures/Low-fidelity_AR_prototype.jpg">
+> <img width="800px" alt="Low-fidelity AR prototype-stage2" src="https://github.com/user-attachments/assets/8b55d538-4b3b-461e-a7c9-27ddd40bc81c">
 
 _**Low-fidelity AR Prototype in Stage2**_
 
