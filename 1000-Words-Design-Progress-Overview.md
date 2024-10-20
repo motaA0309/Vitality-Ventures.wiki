@@ -33,29 +33,26 @@ WebApp Prototype Features
 |<img width="300px" alt="Live Streaming Webpage" src="https://github.com/motaA0309/Vitality-Ventures/blob/main/assets/pictures/live%20streaming.png"> | <img width="300px" alt="shared album webpage" src="https://github.com/motaA0309/Vitality-Ventures/blob/main/assets/pictures/shared%20album.png">  | <img width="300px" alt="editable recipe book" src="https://github.com/motaA0309/Vitality-Ventures/blob/main/assets/pictures/recipe%20book.png">  |
 
 ### Instructions for how to deploy and use this prototype
-Press the power button of Hololens to turn on the device. Enter the PIN to start up the Hololens device
-Launch the cooking app named"DECO3500-3" from the main menu by tapping the app icon with your finger.
-Once the app opens, a list of ingredients will be displayed in front of you.
-Select the recipe, and each step will appear as a pop-up window in sequence for you to follow.
+_**Instruction for KitchenConnect AR Features: **_
+* Open the application 3500_2 (Tomato Egg Salad) or 3500_3 (Tomato Mushroom Pasta) in Hololens.
+* Follow the steps in the recipe on the right. Tick the checkbox of each step when it is done.
+* The ingredients are listed on the left. Users can put the ingredients prepared beneath it.
+* The highlighting finger is controlled by the web application users to point out where they want the AR application user to look at (Simulation only).
+* Use the clock button to start the timer when needed.
+* Characters of ingredients (such as egg and tomato) will provide some hints and encouragment during the cooking process.
+* A congratulation message will pop up when all the steps are done.
 
-Setting a Cooking Timer
-When a step requires timing (e.g., boiling or baking), the app will automatically start a 5-minutes countdown timer.
-The timer will hover in your field of view, near your cooking area, like pot or pan.
-
-You will see animated food characters (like tomatoes or cabbages) representing ingredients.They will provide tips and encouragement as you progress through the recipe.
-
-While cooking, the HoloLens streams video to your partner or friends on the connected web app.They can view your cooking process and interact with you in real time.
-
-Finger Highlighting (which is a stimulator) from Web App Users
-Your partner on the web app can tap their screen to highlight ingredients or parts of the process on your HoloLens display.
-This helps you focus on specific actions or ingredients they are guiding you through.
-
-Taking Screenshots and Recording Videos
-To capture your cooking journey, say “Take a photo” or “Record a video.”
-These screenshots and videos can be saved and shared later to celebrate your achievements.
-
-Complete the Recipe and Celebrate
-Once the recipe is finished, the app will prompt you for a final “congratulation window” to share your completed dish.
+<br>
+* Instruction for KitchenConnect WebApp
+* Open Microsoft hololens application and choose to the live stream option
+* Leave this open on the screen
+* Open OBS or an equivalent streaming device, and choose to stream to Youtube
+* On a diffrent computer -
+> Once the stream is active copy this part of the youtube URL following the part "v="
+> For this link https://www.youtube.com/watch?v=9P_xmUdbeus the ID would be "9P_xmUdbeus"
+> --- Find this part of the code in index HTML and replace the ID after "embed/" and before "?" with the ID attained in the previous step ---
+> <iframe src="[https://www.youtube.com/embed/[INSERT](https://www.youtube.com/embed/%5bINSERT) ID HERE]?autoplay=1&controls=0&modestbranding=1&showinfo=0" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+> Now when you open this webpage it will receive the stream feed from youtube of the hololens app.
 
 ## Summary
 ### What is the problem/opportunity space
