@@ -142,6 +142,6 @@ _**https://github.com/motaA0309/Vitality-Ventures/wiki/Ethical-Considerations**_
 * Chong Xue is our expert in understanding what users need and coming up with creative ideas. He has strong experience in HCI design and is great at leading our team discussions and presentations.
 * Xinyi Liao is our design expert. She will make sure our project looks good and is easy to use. She is also skilled in research and documentation, keeping everything organised.
 * Liuwenxuan Yan is our creative thinker, especially when it comes to colour and innovative designs. She will focus on user experience and help keep our team atmosphere positive and relaxed.
-* Xinyue Li is me, and I mainly focus on the technical side of the project. I have experience in front-end development and physical computing. I will help the team make smart technical choices and develop the product.
+* Xinyue Li is our technical expert. She will mainly focus on the technical side of the project. She has experience in front-end development and physical computing. She will help the team make smart technical choices and develop the product.
 * Kexin Du is our expert in coding. She’s familiar with the React framework to build complex web pages. She also enjoys getting involved in the design process and will make our user interfaces more engaging and visually appealing. 
 * In this semester, we will use our strengths to create a solution that inspires healthier dietary together. Now, let’s move to the domain and problem space of our project
