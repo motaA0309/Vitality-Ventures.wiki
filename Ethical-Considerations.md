@@ -3,6 +3,26 @@ Frameworks are (usually visual) representations of activities, issues, considera
 found useful and have defined and organised for the benefit others (you) who work on similar kinds of problems.
 Frameworks are not a to-do list, but a this-might-be-worth-doing list.
 
+**1. The current situation is** our concept involves users using our system while cooking. Users stay connected via audio-visual feeds with family or friends to guide them in cooking and maintain social connections during an otherwise solitary activity.
+
+**2. The stakeholders are** home cooks, interior designers/architects, and communications/social media professionals.
+
+**3. Our design intentions are:**
+- Maintain relationships through shared activities.
+- Guide users in learning family recipes.
+- Create an interactive environment where loved ones can assist.
+- Collaborate on saving unique recipes.
+
+**4. Unethical situations with our design:**
+- Distractions during cooking can be hazardous.
+- Violations of user privacy, including image and content sharing.
+- Consent issues in a matching process.
+- Public cooking areas may cause random background appearances.
+
+**5. We take responsibility for** data privacy and security, ensuring that all audio-visual data is protected. We also focus on promoting positive social interactions without fostering unhealthy competition.
+
+**6. We do not take responsibility for** personal injuries during cooking or the cost of wasted ingredients if the outcome is unsatisfactory.
+
 
 ## Chosen Framework
 ### Tangible Interaction Framework <br>
