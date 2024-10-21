@@ -109,6 +109,6 @@ Our system creates a clear and intuitive link between users' actions and their r
 
 
 ## References
-* Ben, Matthews. (2024). Week 8 Lecture [PowerPoint slides]. University of Queensland.
+* Ben, Matthews. (2024). DECO3500 Week 8 Lecture [PowerPoint slides]. University of Queensland.
 * Hornecker, Eva, and Jacob Buur. “Getting a Grip on Tangible Interaction: A Framework on Physical Space and Social Interaction.” In Proceedings of the SIGCHI Conference on Human Factors in Computing Systems, 437–46. CHI ’06. New York, NY, USA: Association for Computing Machinery, 2006. https://doi.org/10.1145/1124772.1124838.
 
