@@ -105,7 +105,7 @@ _**Low-fidelity AR Prototype in Stage2**_
 The feedback gathered from the user testing with low-fidelity AR Prototype led us to add features like ingredient lists and cooking timers, beyond just step-by-step instructions and animated avatars. The we use figma to design the interface of WebApp, and implement the AR feature though Unity and Hololens2
 
 > <img width="450px" alt="Conference poster-Team28 DECO3500" src="https://github.com/user-attachments/assets/6ad09a0e-5ef4-4a14-9f9e-45c810fa9d43">
-> <img width="700px" alt="Conference poster-Team28 DECO3500" src="https://github.com/user-attachments/assets/b3374363-2d90-4153-a4d9-e9c124a07fed">
+> <img width="800px" alt="Conference poster-Team28 DECO3500" src="https://github.com/user-attachments/assets/b3374363-2d90-4153-a4d9-e9c124a07fed">
 
 
 Before the tradeshow, we conducted further testing using the prototype to cook tomato mushroom pasta, gathering additional insights for future design improvements.
