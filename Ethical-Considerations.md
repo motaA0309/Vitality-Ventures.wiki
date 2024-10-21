@@ -28,8 +28,8 @@ Frameworks are (usually visual) representations of activities, issues, considera
 found useful and have defined and organised for the benefit others (you) who work on similar kinds of problems.
 Frameworks are not a to-do list, but a this-might-be-worth-doing list.
 ### Tangible Interaction Framework <br>
-
-<img width="600px" alt="Tangible interaction framework" src="https://github.com/motaA0309/Vitality-Ventures/blob/main/tangible%20interaction.png">
+![4b9bcc7134e91346d6f16528307aefa](https://github.com/user-attachments/assets/428c547a-bfdb-43a0-820e-07981443e4d4)
+Figure 2. Tangible Interaction Framework with themes and concepts
 
 **Title:** Getting a grip on tangible interaction: a framework on physical space and social interaction   <br>
 **DOI Link:** https://doi.org/10.1145/1124772.1124838 <br>
