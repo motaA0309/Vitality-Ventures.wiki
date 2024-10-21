@@ -31,6 +31,12 @@ The primary aim of this observation is to gather insights into user behavior dur
 
 https://docs.google.com/document/d/11POYKYdn7MXgX1T0Pc6rEgsG85XYvLVZSrEnZQ40EQk/edit?usp=sharing
 
+## Observation Evidence
+> <img width="800px" alt="kickstart video-Team28 DECO3500" src="https://github.com/motaA0309/Vitality-Ventures/blob/main/assets/pictures/observation_evidence.png>
+
+
+**_the observation recording link： https://youtu.be/JMHsKKAa55o?si=BNuqb9sA1ln5iNIh_**
+
 ## Analysis and Summary of Data
 
 ### Observation 1 (KK)
