@@ -35,7 +35,7 @@ _**Abstact:**_ Our current understanding of human interaction with hybrid or aug
    
 
 _**Why this Framework is suitable for this project?**_ <br> 
-Frameworks provide a structured approach, helping to organize complex considerations such as user behavior and interface flow, ensuring a seamless experience across devices. They also allow designers to work more efficiently by leveraging best practices from previous successful projects, enabling focus on unique features rather than starting from scratch.
+Frameworks provide a structured approach, helping to organize complex considerations such as user behavior and interface flow, ensuring a seamless experience across devices. They also allow designers to work more efficiently by leveraging best practices from previous successful projects, enabling focus on unique features rather than starting from scratch (refered from Week 8 lecture PPT).
 
 For our current design concept, which involves the AR (Augmented Reality) technology, which means more physical and digital elements will be combined together to render a interactive process to users
 
