@@ -108,5 +108,7 @@ Users are encouraged to think and communicate through objects, whether physical 
 Our system creates a clear and intuitive link between users' actions and their results. Physical actions, such as chopping vegetables or stirring a pot, are naturally paired with digital instructions and animations, making the transition between physical and virtual representations seamless. Both users, whether actively cooking or remotely guiding, will perceive this coupling as fluid, enhancing their overall cooking experience.
 
 
-
+## References
+* Ben, Matthews. (2024). Week 8 Lecture [PowerPoint slides]. University of Queensland.
+* Hornecker, Eva, and Jacob Buur. “Getting a Grip on Tangible Interaction: A Framework on Physical Space and Social Interaction.” In Proceedings of the SIGCHI Conference on Human Factors in Computing Systems, 437–46. CHI ’06. New York, NY, USA: Association for Computing Machinery, 2006. https://doi.org/10.1145/1124772.1124838.
 
