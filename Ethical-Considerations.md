@@ -21,7 +21,7 @@
 **6. We do not take responsibility for** personal injuries during cooking or the cost of wasted ingredients if the outcome is unsatisfactory.
 
 ![462534329_1758498004978982_1318497340427323454_n](https://github.com/user-attachments/assets/174d52fc-b6ea-406f-85fb-d90f067a9f7c)
-
+Figure 1. Ethical Considerations in the Design Process
 
 ## Chosen Framework
 Frameworks are (usually visual) representations of activities, issues, considerations. They are a condensation of many things that other people have
