@@ -1,7 +1,4 @@
 # Ethical Considerations
-Frameworks are (usually visual) representations of activities, issues, considerations. They are a condensation of many things that other people have
-found useful and have defined and organised for the benefit others (you) who work on similar kinds of problems.
-Frameworks are not a to-do list, but a this-might-be-worth-doing list.
 
 **1. The current situation is** our concept involves users using our system while cooking. Users stay connected via audio-visual feeds with family or friends to guide them in cooking and maintain social connections during an otherwise solitary activity.
 
@@ -25,6 +22,9 @@ Frameworks are not a to-do list, but a this-might-be-worth-doing list.
 
 
 ## Chosen Framework
+Frameworks are (usually visual) representations of activities, issues, considerations. They are a condensation of many things that other people have
+found useful and have defined and organised for the benefit others (you) who work on similar kinds of problems.
+Frameworks are not a to-do list, but a this-might-be-worth-doing list.
 ### Tangible Interaction Framework <br>
 
 <img width="600px" alt="Tangible interaction framework" src="https://github.com/motaA0309/Vitality-Ventures/blob/main/tangible%20interaction.png">
